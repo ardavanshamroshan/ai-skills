@@ -1,13 +1,24 @@
-# farsi-rtl-responses
+# Farsi RTL Responses
 
-Cursor **rule** + **skill** for Farsi replies with RTL prose and LTR code separation.
+Keep Persian prose right-to-left and commands left-to-right in mixed-language replies.
 
-| File | Use |
-|------|-----|
-| `SKILL.md` | Agent skill (invoke or install under `~/.cursor/skills/`) |
-| `farsi-rtl-responses.mdc` | Cursor always-apply rule (`~/.cursor/rules/`) |
+## Before
 
-Already installed on this machine:
+برای اجرای تست از `php artisan test --filter=Checkout` استفاده کنید و نتیجه را بررسی کنید.
 
-- `~/.cursor/rules/farsi-rtl-responses.mdc`
-- Cursor User Rules → `Farsi RTL responses`
+## After
+
+<div dir="rtl" lang="fa">برای اجرای آزمون خرید، دستور زیر را اجرا کنید.</div>
+
+```bash
+php artisan test --filter=Checkout
+```
+
+<div dir="rtl" lang="fa">سپس نتیجهٔ آزمون را بررسی کنید.</div>
+
+## Choose an installation
+
+- For a personal Cursor skill, copy [SKILL.md](SKILL.md) to `~/.cursor/skills/farsi-rtl-responses/SKILL.md`.
+- For a project rule, copy [farsi-rtl-responses.mdc](farsi-rtl-responses.mdc) into the project’s `.cursor/rules/` directory.
+
+Choose one approach. Review existing files before replacing a rule.

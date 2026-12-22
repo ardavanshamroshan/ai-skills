@@ -1,10 +1,15 @@
-# AI Skills
+# AI skills and coding workflows
 
-Bilingual English/Persian handbook for installed AI agent skills, Cursor rules, plugin skills, and reusable workflows. Published with VitePress on GitHub Pages — same visual language as [System Design](https://ardavanshamroshan.github.io/system-design/) and [Database Engineering](https://ardavanshamroshan.github.io/database-engineering-fundumentals/).
+[English guide](https://ardavanshamroshan.github.io/ai-skills/) · [راهنمای فارسی](docs/fa/index.md) · [Getting started](docs/getting-started.md)
 
-**Site:** [AI Skills](https://ardavanshamroshan.github.io/ai-skills/)
+## Skills I built
 
-## What is inside
+- [Farsi RTL Responses](farsi-rtl-responses/) separates right-to-left explanations from left-to-right commands and code. See the [formatting example](farsi-rtl-responses/README.md).
+- [Model Routing](https://github.com/ardavanshamroshan/model-routing) recommends a model and reasoning level for a coding task. You control the final selection.
+
+## Workflows and third-party tools
+
+Start with the [UI workflow](docs/workflows/ui-pipeline.md). The handbook also documents planning, review and research. The catalog lists tools installed in my environment. Third-party skills and plugins belong to their respective authors.
 
 | Section | Contents |
 | --- | --- |
@@ -29,7 +34,7 @@ Regenerate the machine catalog JSON (after installing/removing skills):
 npm run catalog
 ```
 
-Then re-run the page generator from a prior session or edit featured pages under `docs/skills/`.
+Review the generated catalog before publishing. Edit featured pages under `docs/skills/` and check both languages with `npm run build`.
 
 ## Deploy
 
