@@ -1,6 +1,30 @@
+<div align="center">
+  <img src=".github/readme/banner.png" alt="AI Skills Handbook" width="100%">
+</div>
+
 # AI skills and coding workflows
 
+A bilingual handbook for developers using Codex and Cursor. Pick one task, try the prompt and compare the answer with a result you can verify.
+
 [English guide](https://ardavanshamroshan.github.io/ai-skills/) · [راهنمای فارسی](docs/fa/index.md) · [Getting started](docs/getting-started.md)
+
+## Try a read-only Laravel review
+
+From a Laravel project with Node.js and Git, install the review skill for Codex.
+
+```bash
+npx skills add ardavanshamroshan/laravel-quality --skill laravel-quality-review --agent codex
+```
+
+Open a new chat in the project and select the skill.
+
+```text
+$laravel-quality-review
+Trace the queries in my order listing. Where is each customer loaded?
+Compare one order with twenty. Suggest a regression test without editing files.
+```
+
+The [SQLite example](https://github.com/ardavanshamroshan/laravel-quality/tree/main/examples/orders) gives you a reference case. Lazy loading runs 21 queries for 20 orders. Eager loading runs two and returns the same rows. Check the actual counts in your own project.
 
 ## Skills I built
 
@@ -12,20 +36,16 @@
 
 Start with the [UI workflow](docs/workflows/ui-pipeline.md). The handbook also documents planning, review and research. The catalog lists tools installed in my environment. Third-party skills and plugins belong to their respective authors.
 
-| Section | Contents |
-| --- | --- |
-| Getting started | Skill vs CLI vs rule; install model; quick matrix |
-| Catalog | All skills discovered under `~/.agents/skills` and `~/.cursor/skills` |
-| Featured skill pages | Install, samples, results, links |
-| Workflows | UI pipeline, grilling/planning, review, research |
-| Rules | context7, graphify, caveman, farsi-rtl |
-| Plugins | Postman, MongoDB, Supabase |
+[Browse the catalog](docs/catalog.md) · [Explore workflows](docs/workflows/) · [Rules](docs/rules/) · [Plugins](docs/plugins/)
+
+A skill gives an agent instructions. If a workflow also uses a command-line tool, follow the tool’s installation steps separately.
 
 ## Local development
 
 ```bash
 npm ci
 npm run dev
+# Stop the development server, then check the static build.
 npm run build
 ```
 
@@ -42,11 +62,3 @@ Review the generated catalog before publishing. Edit featured pages under `docs/
 Push to `main` runs `.github/workflows/deploy.yml` and publishes to GitHub Pages at `/ai-skills/`.
 
 Enable **Settings → Pages → GitHub Actions** on the repository after the first push.
-
-## Skill versus executable
-
-A skill gives the agent instructions. A CLI executable does the work. Installing a skill does not necessarily install its CLI. See [Getting started](docs/getting-started.md).
-
-## Legacy quick guide
-
-The previous Codex-focused install notes for Playwright, Unslop, Strix, SkillUI, Context7, and UI UX Pro Max now live as first-class pages under `docs/skills/` and `docs/workflows/ui-pipeline.md`.
