@@ -4,7 +4,7 @@ layout: home
 hero:
   name: مهارت‌های AI
   text: راهنمای مهارت‌های ایجنت
-  tagline: نصب، نمونه استفاده، گردش‌کار و کاتالوگ زندهٔ مهارت‌های Cursor / Codex روی این ماشین.
+  tagline: راهنمای کاربردی کدکس و کرسر، شامل مهارت‌های لاراول، نمایش درست متن فارسی و ابزارهای دیگر توسعه‌دهندگان.
   actions:
     - theme: brand
       text: شروع کار
@@ -14,6 +14,9 @@ hero:
       link: /fa/catalog
 
 features:
+  - title: Laravel Quality
+    details: تغییرات کد لاراول را بررسی کنید و با یک مثال عملی تعداد کوئری‌های نمایش ۲۰ سفارش را از ۲۱ به ۲ برسانید.
+    link: /fa/skills/laravel-quality
   - title: Skill در برابر Rule و CLI
     details: فرق دستورالعمل، ابزار اجرایی، و قانون همیشه‌روشن.
     link: /fa/getting-started

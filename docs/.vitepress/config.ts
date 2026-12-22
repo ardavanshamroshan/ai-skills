@@ -11,6 +11,7 @@ const authorFooterFa =
   'ساخته‌شده توسط <a href="https://ardavanshamroshan.ir" target="_blank" rel="noopener">Ardavan ShamRoshan</a> · <a href="https://github.com/ardavanshamroshan" target="_blank" rel="noopener">GitHub</a>'
 
 const featuredSkills = [
+  'laravel-quality',
   'find-docs',
   'deslop',
   'unslop',

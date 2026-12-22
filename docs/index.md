@@ -4,7 +4,7 @@ layout: home
 hero:
   name: AI Skills
   text: Agent skills handbook
-  tagline: Install guides, usage samples, workflows, and a live catalog of skills on this machine — Cursor, Codex, and friends.
+  tagline: Practical guides to Codex and Cursor, including my Laravel Quality skills, Farsi RTL responses and third-party tools.
   actions:
     - theme: brand
       text: Getting started
@@ -14,6 +14,9 @@ hero:
       link: /catalog
 
 features:
+  - title: Laravel Quality
+    details: Review a Laravel diff and reproduce a 21-to-2 query example with Eloquent and SQLite.
+    link: /skills/laravel-quality
   - title: Skill vs rule vs CLI
     details: Know what installs instructions, what installs executables, and what always-on rules change agent behavior.
     link: /getting-started
