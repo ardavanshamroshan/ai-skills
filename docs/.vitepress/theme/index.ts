@@ -1,7 +1,6 @@
 import DefaultTheme from 'vitepress/theme'
 import Layout from './Layout.vue'
 import NavNewBadge from './components/NavNewBadge.vue'
-import './custom.css'
 import './paths.css'
 import type { EnhanceAppContext } from 'vitepress'
 

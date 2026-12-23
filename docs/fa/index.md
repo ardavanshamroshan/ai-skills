@@ -14,6 +14,34 @@ intro:
       text: فهرست ابزارها
       link: /fa/catalog
 
+groups:
+- name: مهارت‌ها
+  tab: مهارت‌ها
+  count: 3
+- name: گردش کار
+  tab: گردش کار
+  count: 3
+- name: زبان
+  tab: زبان
+  count: 1
+shortcuts:
+- - کیفیت لاراول
+  - بازبینی تغییرات
+  - /fa/skills/laravel-quality
+  - 6
+- - راه‌اندازی
+  - شروع کار
+  - /fa/getting-started
+  - 4
+- - فهرست ابزارها
+  - مشاهدهٔ ابزارها
+  - /fa/catalog
+  - 2
+- - طراحی رابط
+  - ساخت رابط
+  - /fa/workflows/ui-pipeline
+  - 3
+
 lessons:
   - title: Laravel Quality
     details: تغییرات کد لاراول را بررسی کنید و با یک مثال عملی تعداد کوئری‌های نمایش ۲۰ سفارش را از ۲۱ به ۲ برسانید.

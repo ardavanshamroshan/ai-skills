@@ -186,7 +186,7 @@ export default defineConfig({
     search: { provider: 'local', options: { detailedView: true } },
   },
   head: [
-    ['link', { rel: 'stylesheet', href: `${base}fonts/fonts.css` }],
+    ['link', { rel: 'stylesheet', href: `${base}library/library.css` }],
     ['link', { rel: 'icon', href: `${base}logo.svg`, type: 'image/svg+xml' }],
     ['link', { rel: 'icon', href: `${base}favicon-32x32.png`, type: 'image/png', sizes: '32x32' }],
     ['link', { rel: 'icon', href: `${base}favicon-16x16.png`, type: 'image/png', sizes: '16x16' }],

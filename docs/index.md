@@ -14,6 +14,34 @@ intro:
       text: Tool catalog
       link: /catalog
 
+groups:
+- name: Skills by Ardavan
+  tab: Skills
+  count: 3
+- name: Tools and workflows
+  tab: Workflows
+  count: 3
+- name: Other language
+  tab: Language
+  count: 1
+shortcuts:
+- - Laravel Quality
+  - Review a change
+  - /skills/laravel-quality
+  - 6
+- - Setup
+  - Get started
+  - /getting-started
+  - 4
+- - Tool catalog
+  - Browse tools
+  - /catalog
+  - 2
+- - UI workflow
+  - Build an interface
+  - /workflows/ui-pipeline
+  - 3
+
 lessons:
   - title: Laravel Quality
     details: Review a Laravel diff and reproduce a 21-to-2 query example with Eloquent and SQLite.
