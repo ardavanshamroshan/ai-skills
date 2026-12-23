@@ -175,6 +175,8 @@ const faNav: DefaultTheme.NavItem[] = [
 ]
 
 export default defineConfig({
+  // Only load the lesson the reader opens, even when the sidebar is long.
+  router: { prefetchLinks: false },
   title: 'AI Skills',
   description: 'Installed AI agent skills, rules, workflows, and install guides',
   base,
@@ -186,9 +188,7 @@ export default defineConfig({
     search: { provider: 'local', options: { detailedView: true, disableQueryPersistence: true } },
   },
   head: [
-    ['link', { rel: 'stylesheet', href: `${base}library/reader-theme.css` }],
-    ['link', { rel: 'stylesheet', href: `${base}library/library.css?v=compact` }],
-    ['link', { rel: 'stylesheet', href: `${base}library/compact.css?v=directory` }],
+    ['link', { rel: 'stylesheet', href: `${base}library/site.min.css?v=fast1` }],
     ['link', { rel: 'icon', href: `${base}library/marks/ai-32.png`, sizes:'32x32', type:'image/png' }],
     ['link', { rel: 'icon', href: `${base}library/marks/ai.svg`, sizes:'any', type:'image/svg+xml' }],
     ['link', { rel: 'apple-touch-icon', href: `${base}library/marks/ai-180.png` }],
