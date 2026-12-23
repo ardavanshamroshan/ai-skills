@@ -178,10 +178,10 @@ export default defineConfig({
   title: 'AI Skills',
   description: 'Installed AI agent skills, rules, workflows, and install guides',
   base,
+  appearance: 'light',
   cleanUrls: true,
   lastUpdated: true,
   ignoreDeadLinks: true,
-  appearance: 'dark',
   themeConfig: {
     search: { provider: 'local', options: { detailedView: true } },
   },
@@ -192,7 +192,7 @@ export default defineConfig({
     ['link', { rel: 'icon', href: `${base}favicon-16x16.png`, type: 'image/png', sizes: '16x16' }],
     ['link', { rel: 'shortcut icon', href: `${base}favicon.ico` }],
     ['link', { rel: 'apple-touch-icon', href: `${base}apple-touch-icon.png`, sizes: '180x180' }],
-    ['meta', { name: 'theme-color', content: '#e85d00' }],
+    ['meta', { name: 'theme-color', content: '#ba3021' }],
   ],
   markdown: {
     theme: {

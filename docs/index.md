@@ -1,7 +1,8 @@
 ---
 layout: home
+markdownStyles: false
 
-hero:
+intro:
   name: AI Skills
   text: Agent skills handbook
   tagline: Practical guides to Codex and Cursor, including my Laravel Quality skills, Farsi RTL responses and third-party tools.
@@ -13,7 +14,7 @@ hero:
       text: Tool catalog
       link: /catalog
 
-features:
+lessons:
   - title: Laravel Quality
     details: Review a Laravel diff and reproduce a 21-to-2 query example with Eloquent and SQLite.
     link: /skills/laravel-quality
@@ -33,6 +34,6 @@ features:
     details: UI pipeline, planning/grilling, review cleanup, and research with live docs.
     link: /workflows/ui-pipeline
   - title: Bilingual
-    details: English and Persian pages with the same theme as Database Engineering and System Design.
+    details: Read the Persian handbook with right-to-left examples and English code snippets.
     link: /fa/
 ---

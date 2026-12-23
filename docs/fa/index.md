@@ -1,7 +1,8 @@
 ---
 layout: home
+markdownStyles: false
 
-hero:
+intro:
   name: مهارت‌های AI
   text: راهنمای مهارت‌های ایجنت
   tagline: راهنمای کاربردی کدکس و کرسر، شامل مهارت‌های لاراول، نمایش درست متن فارسی و ابزارهای دیگر توسعه‌دهندگان.
@@ -13,7 +14,7 @@ hero:
       text: فهرست ابزارها
       link: /fa/catalog
 
-features:
+lessons:
   - title: Laravel Quality
     details: تغییرات کد لاراول را بررسی کنید و با یک مثال عملی تعداد کوئری‌های نمایش ۲۰ سفارش را از ۲۱ به ۲ برسانید.
     link: /fa/skills/laravel-quality
@@ -33,6 +34,6 @@ features:
     details: پایپ‌لاین UI، برنامه‌ریزی، بازبینی، تحقیق با داک زنده.
     link: /fa/workflows/ui-pipeline
   - title: دو زبانه
-    details: همان تم Database Engineering و System Design.
+    details: همین راهنما را با مثال‌ها و توضیحات انگلیسی بخوانید.
     link: /
 ---

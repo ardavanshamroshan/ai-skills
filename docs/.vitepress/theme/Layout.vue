@@ -1,11 +1,14 @@
 <script setup lang="ts">
 import { nextTick, onMounted, watch } from 'vue'
+import CoursePath from './CoursePath.vue'
+import { useData } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
 import { useRoute } from 'vitepress'
 import LangTabs from './components/LangTabs.vue'
 import SiteAuthor from './components/SiteAuthor.vue'
 
 const { Layout } = DefaultTheme
+const { lang } = useData()
 const route = useRoute()
 
 function wrapTables() {
@@ -51,7 +54,9 @@ function onSidebarNavigation(event: MouseEvent) {
 
 <template>
   <Layout @click.capture="onSidebarNavigation">
+    <template #home-hero-before><CoursePath /></template>
     <template #doc-before>
+      <a class="course-return" href="https://ardavanshamroshan.github.io/#learning">{{ lang.startsWith('fa') ? '→ دوره‌های رایگان' : '← Free GitHub courses' }}</a>
       <LangTabs />
     </template>
     <template #sidebar-nav-after>
