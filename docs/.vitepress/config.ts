@@ -183,12 +183,12 @@ export default defineConfig({
   lastUpdated: true,
   ignoreDeadLinks: true,
   themeConfig: {
-    search: { provider: 'local', options: { detailedView: true } },
+    search: { provider: 'local', options: { detailedView: true, disableQueryPersistence: true } },
   },
   head: [
     ['link', { rel: 'stylesheet', href: `${base}library/reader-theme.css` }],
     ['link', { rel: 'stylesheet', href: `${base}library/library.css?v=compact` }],
-    ['link', { rel: 'stylesheet', href: `${base}library/compact.css` }],
+    ['link', { rel: 'stylesheet', href: `${base}library/compact.css?v=search` }],
     ['link', { rel: 'icon', href: `${base}library/marks/ai-32.png`, sizes:'32x32', type:'image/png' }],
     ['link', { rel: 'icon', href: `${base}library/marks/ai.svg`, sizes:'any', type:'image/svg+xml' }],
     ['link', { rel: 'apple-touch-icon', href: `${base}library/marks/ai-180.png` }],
@@ -211,7 +211,7 @@ export default defineConfig({
         logo: '/library/marks/ai.svg',
         siteTitle: 'AI Skills',
         outline: { label: 'On this page', level: [2, 3] },
-        search: { provider: 'local', options: { detailedView: true } },
+        search: { provider: 'local', options: { detailedView: true, disableQueryPersistence: true } },
         nav: enNav,
         socialLinks: [{ icon: 'github', link: repo }],
         sidebar: enSidebar,
@@ -234,6 +234,7 @@ export default defineConfig({
         search: {
           provider: 'local',
           options: {
+            disableQueryPersistence: true,
             detailedView: true,
             translations: {
               button: { buttonText: 'جستجو', buttonAriaLabel: 'جستجو' },
