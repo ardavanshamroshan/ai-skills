@@ -187,12 +187,11 @@ export default defineConfig({
   },
   head: [
     ['link', { rel: 'stylesheet', href: `${base}library/reader-theme.css` }],
-    ['link', { rel: 'stylesheet', href: `${base}library/library.css` }],
-    ['link', { rel: 'icon', href: `${base}logo.svg`, type: 'image/svg+xml' }],
-    ['link', { rel: 'icon', href: `${base}favicon-32x32.png`, type: 'image/png', sizes: '32x32' }],
-    ['link', { rel: 'icon', href: `${base}favicon-16x16.png`, type: 'image/png', sizes: '16x16' }],
-    ['link', { rel: 'shortcut icon', href: `${base}favicon.ico` }],
-    ['link', { rel: 'apple-touch-icon', href: `${base}apple-touch-icon.png`, sizes: '180x180' }],
+    ['link', { rel: 'stylesheet', href: `${base}library/library.css?v=compact` }],
+    ['link', { rel: 'stylesheet', href: `${base}library/compact.css` }],
+    ['link', { rel: 'icon', href: `${base}library/marks/ai-32.png`, sizes:'32x32', type:'image/png' }],
+    ['link', { rel: 'icon', href: `${base}library/marks/ai.svg`, sizes:'any', type:'image/svg+xml' }],
+    ['link', { rel: 'apple-touch-icon', href: `${base}library/marks/ai-180.png` }],
     ['meta', { name: 'theme-color', content: '#ba3021' }],
   ],
   markdown: {
@@ -209,7 +208,7 @@ export default defineConfig({
       title: 'AI Skills',
       description: 'Installed AI agent skills, rules, workflows, and install guides',
       themeConfig: {
-        logo: { light: '/images/logo-mark.png', dark: '/images/logo-mark.png' },
+        logo: '/library/marks/ai.svg',
         siteTitle: 'AI Skills',
         outline: { label: 'On this page', level: [2, 3] },
         search: { provider: 'local', options: { detailedView: true } },
@@ -229,7 +228,7 @@ export default defineConfig({
       title: 'مهارت‌های AI',
       description: 'مستندات مهارت‌ها، قوانین و گردش‌کارهای ایجنت',
       themeConfig: {
-        logo: { light: '/images/logo-mark.png', dark: '/images/logo-mark.png' },
+        logo: '/library/marks/ai.svg',
         siteTitle: 'مهارت‌های AI',
         outline: { label: 'در این صفحه', level: [2, 3] },
         search: {
