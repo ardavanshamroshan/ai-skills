@@ -20,7 +20,7 @@ groups:
   count: 3
 - name: گردش کار
   tab: گردش کار
-  count: 3
+  count: 6
 - name: زبان
   tab: زبان
   count: 1
@@ -58,9 +58,18 @@ lessons:
   - title: مهارت‌های دیگر توسعه‌دهندگان
     details: Context7، deslop/unslop، grilling و code-review، Playwright، Strix، SkillUI.
     link: /fa/skills/find-docs
-  - title: گردش‌کارها
-    details: پایپ‌لاین UI، برنامه‌ریزی، بازبینی، تحقیق با داک زنده.
+  - title: پایپ‌لاین UI
+    details: رابط کاربری را از روی نمونه بسازید و در مرورگر بررسی کنید.
     link: /fa/workflows/ui-pipeline
+  - title: برنامه‌ریزی و پرسش‌ها
+    details: پیش از کدنویسی نیازمندی‌ها را روشن کنید.
+    link: /fa/workflows/planning
+  - title: بازبینی و پاکسازی
+    details: تغییرات را با نیازمندی‌ها بسنجید و کد را ساده کنید.
+    link: /fa/workflows/review
+  - title: تحقیق و مستندات
+    details: کتابخانه را پیدا کنید و مستندات نسخهٔ مورد استفاده را بخوانید.
+    link: /fa/workflows/research
   - title: دو زبانه
     details: همین راهنما را با مثال‌ها و توضیحات انگلیسی بخوانید.
     link: /

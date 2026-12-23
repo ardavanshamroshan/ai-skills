@@ -20,7 +20,7 @@ groups:
   count: 3
 - name: Tools and workflows
   tab: Workflows
-  count: 3
+  count: 6
 - name: Other language
   tab: Language
   count: 1
@@ -58,9 +58,18 @@ lessons:
   - title: Third-party skills
     details: Context7, deslop/unslop, grilling & code-review, Playwright, Strix, SkillUI, UI UX Pro Max.
     link: /skills/find-docs
-  - title: Workflows
-    details: UI pipeline, planning/grilling, review cleanup, and research with live docs.
+  - title: UI pipeline
+    details: Build an interface from a reference and check it in the browser.
     link: /workflows/ui-pipeline
+  - title: Planning and questions
+    details: Clarify the requirements before writing code.
+    link: /workflows/planning
+  - title: Review and cleanup
+    details: Check a change against the requirements and simplify the code.
+    link: /workflows/review
+  - title: Research and documentation
+    details: Find a library and check the documentation for your version.
+    link: /workflows/research
   - title: Bilingual
     details: Read the Persian handbook with right-to-left examples and English code snippets.
     link: /fa/
