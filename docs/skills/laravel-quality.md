@@ -1,6 +1,6 @@
 # Laravel Quality
 
-[GitHub](https://github.com/ardavanshamroshan/laravel-quality) · [فارسی](/fa/skills/laravel-quality) · [MIT license](https://github.com/ardavanshamroshan/laravel-quality/blob/main/LICENSE)
+[GitHub](https://github.com/ardavanshamroshan/laravel-quality) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/laravel-quality) · [MIT license](https://github.com/ardavanshamroshan/laravel-quality/blob/main/LICENSE)
 
 I built eight independent skills for Laravel and PHP. Start with a read-only review to see what your agent can establish from a diff. Use a separate refactoring skill when you want code changes.
 

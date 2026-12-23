@@ -1,3 +1,4 @@
+import { persianMarkdown } from './theme/bidi.mjs'
 import { defineConfig, type DefaultTheme } from 'vitepress'
 import catalog from '../../scripts/catalog.json'
 
@@ -188,13 +189,14 @@ export default defineConfig({
     search: { provider: 'local', options: { detailedView: true, disableQueryPersistence: true } },
   },
   head: [
-    ['link', { rel: 'stylesheet', href: `${base}library/site.min.css?v=fast1` }],
+    ['link', { rel: 'stylesheet', href: `${base}library/site.min.css?v=fa2` }],
     ['link', { rel: 'icon', href: `${base}library/marks/ai-32.png`, sizes:'32x32', type:'image/png' }],
     ['link', { rel: 'icon', href: `${base}library/marks/ai.svg`, sizes:'any', type:'image/svg+xml' }],
     ['link', { rel: 'apple-touch-icon', href: `${base}library/marks/ai-180.png` }],
     ['meta', { name: 'theme-color', content: '#ba3021' }],
   ],
   markdown: {
+    config: persianMarkdown,
     theme: {
       light: 'github-light-high-contrast',
       dark: 'github-dark',
