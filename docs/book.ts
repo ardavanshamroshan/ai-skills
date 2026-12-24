@@ -1,16 +1,6 @@
-import { persianMarkdown } from './theme/bidi.mjs'
-import { defineConfig, type DefaultTheme } from 'vitepress'
-import catalog from '../../scripts/catalog.json'
-
-const base = '/ai-skills/'
+import type { DefaultTheme } from 'vitepress'
+import catalog from '../scripts/catalog.json'
 const repo = 'https://github.com/ardavanshamroshan/ai-skills'
-
-const authorFooterEn =
-  'Built by <a href="https://ardavanshamroshan.ir" target="_blank" rel="noopener">Ardavan ShamRoshan</a> · <a href="https://github.com/ardavanshamroshan" target="_blank" rel="noopener">GitHub</a>'
-
-const authorFooterFa =
-  'ساخته‌شده توسط <a href="https://ardavanshamroshan.ir" target="_blank" rel="noopener">Ardavan ShamRoshan</a> · <a href="https://github.com/ardavanshamroshan" target="_blank" rel="noopener">GitHub</a>'
-
 const featuredSkills = [
   'laravel-quality',
   'find-docs',
@@ -175,101 +165,8 @@ const faNav: DefaultTheme.NavItem[] = [
   { text: 'GitHub', link: repo },
 ]
 
-export default defineConfig({
-  // Only load the lesson the reader opens, even when the sidebar is long.
-  router: { prefetchLinks: false },
-  title: 'AI Skills',
-  description: 'Installed AI agent skills, rules, workflows, and install guides',
-  base,
-  appearance: 'light',
-  cleanUrls: true,
-  lastUpdated: true,
-  ignoreDeadLinks: true,
-  themeConfig: {
-    search: { provider: 'local', options: { detailedView: true, disableQueryPersistence: true } },
-  },
-  head: [
-    ['link', { rel: 'stylesheet', href: `${base}library/site.min.css?v=fa2` }],
-    ['link', { rel: 'icon', href: `${base}library/marks/ai-32.png`, sizes:'32x32', type:'image/png' }],
-    ['link', { rel: 'icon', href: `${base}library/marks/ai.svg`, sizes:'any', type:'image/svg+xml' }],
-    ['link', { rel: 'apple-touch-icon', href: `${base}library/marks/ai-180.png` }],
-    ['meta', { name: 'theme-color', content: '#ba3021' }],
-  ],
-  markdown: {
-    config: persianMarkdown,
-    theme: {
-      light: 'github-light-high-contrast',
-      dark: 'github-dark',
-    },
-    lineNumbers: true,
-  },
-  locales: {
-    root: {
-      label: 'English',
-      lang: 'en-US',
-      title: 'AI Skills',
-      description: 'Installed AI agent skills, rules, workflows, and install guides',
-      themeConfig: {
-        logo: '/library/marks/ai.svg',
-        siteTitle: 'AI Skills',
-        outline: { label: 'On this page', level: [2, 3] },
-        search: { provider: 'local', options: { detailedView: true, disableQueryPersistence: true } },
-        nav: enNav,
-        socialLinks: [{ icon: 'github', link: repo }],
-        sidebar: enSidebar,
-        footer: {
-          message: authorFooterEn,
-          copyright: 'Personal skill docs — free to learn and share',
-        },
-      },
-    },
-    fa: {
-      label: 'فارسی',
-      lang: 'fa-IR',
-      dir: 'rtl',
-      title: 'مهارت‌های AI',
-      description: 'مستندات مهارت‌ها، قوانین و گردش‌کارهای ایجنت',
-      themeConfig: {
-        logo: '/library/marks/ai.svg',
-        siteTitle: 'مهارت‌های AI',
-        outline: { label: 'در این صفحه', level: [2, 3] },
-        search: {
-          provider: 'local',
-          options: {
-            disableQueryPersistence: true,
-            detailedView: true,
-            translations: {
-              button: { buttonText: 'جستجو', buttonAriaLabel: 'جستجو' },
-              modal: {
-                displayDetails: 'نمایش جزئیات',
-                resetButtonTitle: 'پاک کردن',
-                backButtonTitle: 'بازگشت',
-                noResultsText: 'نتیجه‌ای نبود',
-                footer: {
-                  selectText: 'انتخاب',
-                  navigateText: 'جابه‌جایی',
-                  closeText: 'بستن',
-                },
-              },
-            },
-          },
-        },
-        nav: faNav,
-        socialLinks: [{ icon: 'github', link: repo }],
-        sidebar: faSidebar,
-        footer: {
-          message: authorFooterFa,
-          copyright: 'مستندات شخصی مهارت‌ها — آزاد برای یادگیری و اشتراک',
-        },
-        darkModeSwitchLabel: 'ظاهر',
-        lightModeSwitchTitle: 'حالت روشن',
-        darkModeSwitchTitle: 'حالت تاریک',
-        sidebarMenuLabel: 'منو',
-        returnToTopLabel: 'بازگشت به بالا',
-        langMenuLabel: 'تغییر زبان',
-        lastUpdated: { text: 'آخرین به‌روزرسانی' },
-        docFooter: { prev: 'قبلی', next: 'بعدی' },
-      },
-    },
-  },
-})
+export default {
+  title: 'AI Skills', description: 'Installed AI agent skills, rules, workflows, and install guides',
+  sidebar: enSidebar, nav: enNav,
+  fa: { title: 'مهارت‌های AI', description: 'مستندات مهارت‌ها، قوانین و گردش‌کارهای ایجنت', sidebar: faSidebar, nav: faNav }
+}

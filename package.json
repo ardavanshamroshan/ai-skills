@@ -10,6 +10,7 @@
     "catalog": "python3 scripts/generate-catalog.py"
   },
   "devDependencies": {
+    "developer-library": "https://codeload.github.com/ardavanshamroshan/ardavanshamroshan.github.io/tar.gz/b8b5964c0c5f05e93007d3c840b5b597aebcd4bd",
     "vitepress": "^1.6.4",
     "vue": "^3.5.21"
   }
