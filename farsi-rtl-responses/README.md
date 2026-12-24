@@ -18,7 +18,9 @@ php artisan test --filter=Checkout
 
 ## Choose an installation
 
-- For a personal Cursor skill, copy [SKILL.md](SKILL.md) to `~/.cursor/skills/farsi-rtl-responses/SKILL.md`.
+- For a personal Cursor skill, copy [SKILL.md](SKILL.md) and [LICENSE](LICENSE) to `~/.cursor/skills/farsi-rtl-responses/`.
 - For a project rule, copy [farsi-rtl-responses.mdc](farsi-rtl-responses.mdc) into the project’s `.cursor/rules/` directory.
 
 Choose one approach. Review existing files before replacing a rule.
+
+Created by [Ardavan Shamroshan](https://github.com/ardavanshamroshan) · [MIT license](LICENSE)
