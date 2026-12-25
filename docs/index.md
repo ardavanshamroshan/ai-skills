@@ -5,7 +5,7 @@ markdownStyles: false
 intro:
   name: AI Skills
   text: Agent skills handbook
-  tagline: Practical guides to Codex and Cursor, including my Laravel Quality skills, Farsi RTL responses and third-party tools.
+  tagline: Use Codex and Cursor to review Laravel and FastAPI code, edit Persian text and check right-to-left layouts.
   actions:
     - theme: brand
       text: Try Laravel Quality
@@ -17,7 +17,7 @@ intro:
 groups:
 - name: Skills by Ardavan
   tab: Skills
-  count: 3
+  count: 5
 - name: Tools and workflows
   tab: Workflows
   count: 6
@@ -46,6 +46,12 @@ lessons:
   - title: Laravel Quality
     details: Review a Laravel diff and reproduce a 21-to-2 query example with Eloquent and SQLite.
     link: /skills/laravel-quality
+  - title: FastAPI Quality
+    details: Explore eight Python and FastAPI skills. Start by checking an async route for blocking calls.
+    link: /skills/fastapi-quality
+  - title: Persian Content & RTL UI
+    details: Fix Persian spacing and check that commands and paths stay readable in a right-to-left interface.
+    link: /skills/persian-rtl-ui
   - title: Farsi RTL Responses
     details: Keep Persian explanations readable alongside commands, snippets and paths.
     link: /skills/farsi-rtl-responses

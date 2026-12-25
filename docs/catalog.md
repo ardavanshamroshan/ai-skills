@@ -1,5 +1,12 @@
 # Catalog
 
+## Skill guides
+
+- [FastAPI Quality](/skills/fastapi-quality) — Explore eight Python and FastAPI skills. Start by checking an async route for blocking calls.
+- [Persian Content & RTL UI](/skills/persian-rtl-ui) — Fix Persian spacing and check that commands and paths stay readable in a right-to-left interface.
+
+## Installed skills
+
 Installed agent skills on this machine: **38**.
 
 Paths: `~/.agents/skills`, `~/.cursor/skills`.

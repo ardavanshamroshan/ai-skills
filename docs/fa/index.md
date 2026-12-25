@@ -5,7 +5,7 @@ markdownStyles: false
 intro:
   name: مهارت‌های AI
   text: راهنمای مهارت‌های ایجنت
-  tagline: راهنمای کاربردی کدکس و کرسر، شامل مهارت‌های لاراول، نمایش درست متن فارسی و ابزارهای دیگر توسعه‌دهندگان.
+  tagline: با کدکس و کرسر کدهای لاراول و FastAPI را بازبینی کنید، متن فارسی را ویرایش کنید و نمایش آن را در رابط راست‌به‌چپ بسنجید.
   actions:
     - theme: brand
       text: اجرای Laravel Quality
@@ -17,7 +17,7 @@ intro:
 groups:
 - name: مهارت‌ها
   tab: مهارت‌ها
-  count: 3
+  count: 5
 - name: گردش کار
   tab: گردش کار
   count: 6
@@ -46,6 +46,12 @@ lessons:
   - title: Laravel Quality
     details: تغییرات کد لاراول را بررسی کنید و با یک مثال عملی تعداد کوئری‌های نمایش ۲۰ سفارش را از ۲۱ به ۲ برسانید.
     link: /fa/skills/laravel-quality
+  - title: FastAPI Quality
+    details: با هشت مهارت برای پایتون و FastAPI آشنا شوید و یک مسیر ناهمگام را از نظر عملیات مسدودکننده بررسی کنید.
+    link: /fa/skills/fastapi-quality
+  - title: Persian Content & RTL UI
+    details: نیم‌فاصله‌ها را اصلاح کنید و خوانایی متن فارسی را کنار دستورها و مسیر فایل‌ها بسنجید.
+    link: /fa/skills/persian-rtl-ui
   - title: Farsi RTL Responses
     details: توضیحات فارسی را کنار دستورها، قطعه‌کدها و مسیرهای فایل خوانا نگه دارید.
     link: /fa/skills/farsi-rtl-responses

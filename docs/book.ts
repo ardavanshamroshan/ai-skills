@@ -3,6 +3,8 @@ import catalog from '../scripts/catalog.json'
 const repo = 'https://github.com/ardavanshamroshan/ai-skills'
 const featuredSkills = [
   'laravel-quality',
+  'fastapi-quality',
+  'persian-rtl-ui',
   'find-docs',
   'deslop',
   'unslop',
