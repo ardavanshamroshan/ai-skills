@@ -1,5 +1,5 @@
 # `find-docs` (Context7)
 
-Fetch **current** library and framework documentation instead of guessing from training cutoff. **Source:** [upstash/context7](https://github.com/upstash/context7) · skill + always-on [rule](/rules/context7) · CLI: `ctx7`
+برای بررسی روش استفاده از یک کتابخانه، مستندات نسخهٔ مورد استفاده در پروژه را با Context7 پیدا کنید. اگر می‌خواهید این کار در کرسر به‌صورت خودکار انجام شود، [قاعدهٔ Context7](/fa/rules/context7) را بخوانید.
 
-نسخهٔ کامل (نصب، What it does، When، جداول، FAQ): [English](/skills/find-docs).
+[مخزن Context7](https://github.com/upstash/context7) · [راهنمای کامل انگلیسی](/skills/find-docs)

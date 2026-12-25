@@ -1,28 +1,17 @@
 # `gsap-performance`
 
-Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or when the user asks about animation performance, FPS, or smooth 60fps.
+[Skill source](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-performance/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/gsap-performance)
 
-## Type
-
-Agent skill (`SKILL.md`)
+Find animation work that repeatedly forces the browser to calculate layout.
 
 ## Install
 
+With Git and Node.js installed, run this command from the project root. For Codex, replace `cursor` with `codex`.
+
 ```bash
-# If published on skills.sh / GitHub:
-npx skills add <owner/repo> -g -y -s gsap-performance
+npx skills add greensock/gsap-skills --skill gsap-performance --agent cursor
 ```
 
-Check [skills.sh](https://skills.sh/) or the skill’s upstream repo for the exact package.
+## Example request
 
-## Usage
-
-Ask the agent to use `gsap-performance` explicitly, or use the skill’s documented trigger / `$` / `/` command.
-
-## Locations on this machine
-
-`agents`
-
-## Status
-
-Installed locally. Expand this page with project-specific samples as you use it.
+> `gsap-performance` Check this tween for repeated layout reads. Could a transform replace the changes to left?

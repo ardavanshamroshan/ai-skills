@@ -1,20 +1,17 @@
-# caveman-stats
+# `caveman-stats`
 
-Show real token usage and estimated savings for the current session. Reads directly from the Claude Code session log — no AI estimation. Triggers on /caveman-stats. Output is injected by the mode-tracker hook; the model itself does not compute the numbers.
+[فایل مهارت](https://github.com/JuliusBrussee/caveman/blob/main/skills/caveman-stats/SKILL.md) · [English](/skills/caveman-stats)
 
-## نوع
-
-مهارت Agent
+مصرف ثبت‌شدهٔ توکن‌ها را در نشست Claude Code ببینید. تفکیک مصرف بر اساس حالت به داده‌های ثبت‌شده در همان نشست بستگی دارد.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/caveman-stats](/skills/caveman-stats).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. این دستور برای Claude Code است.
 
-## نمونه استفاده
+```bash
+npx skills add JuliusBrussee/caveman --skill caveman-stats --agent claude-code
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `caveman-stats` را صریح اجرا کند.
-
-## لینک انگلیسی
-
-[English page](/skills/caveman-stats)
+> `caveman-stats` تعداد توکن‌های خروجی و توکن‌های خوانده‌شده از حافظهٔ نهان را برای این نشست نشان بده و بگو کدام داده‌ها در دسترس نیستند.

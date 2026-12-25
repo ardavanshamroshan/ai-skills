@@ -1,20 +1,17 @@
-# caveman-commit
+# `caveman-commit`
 
-Ultra-compressed commit message generator. Cuts noise from commit messages while preserving intent and reasoning. Conventional Commits format. Subject ≤50 chars, body only when "why" isn't obvious. Use when user says "write a commit", "commit message", "generate commit", "/commit", or invokes /caveman-commit. Auto-triggers when staging changes.
+[فایل مهارت](https://github.com/JuliusBrussee/caveman/blob/main/skills/caveman-commit/SKILL.md) · [English](/skills/caveman-commit)
 
-## نوع
-
-مهارت Agent
+از روی تغییرات کد، یک پیام کوتاه برای کامیت با قالب Conventional Commits بنویسید.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/caveman-commit](/skills/caveman-commit).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`.
 
-## نمونه استفاده
+```bash
+npx skills add JuliusBrussee/caveman --skill caveman-commit --agent cursor
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `caveman-commit` را صریح اجرا کند.
-
-## لینک انگلیسی
-
-[English page](/skills/caveman-commit)
+> `caveman-commit` برای تغییرات آمادهٔ ثبت، عنوانی یک‌خطی بنویس که دلیل تغییر سقف تلاش‌های مجدد را توضیح دهد.

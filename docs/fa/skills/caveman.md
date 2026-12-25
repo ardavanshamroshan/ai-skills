@@ -1,20 +1,17 @@
-# caveman
+# `caveman`
 
-Ultra-compressed communication mode. Cuts token usage ~75% by speaking like caveman while keeping full technical accuracy. Supports intensity levels: lite, full (default), ultra, wenyan-lite, wenyan-full, wenyan-ultra. Use when user says "caveman mode", "talk like caveman", "use caveman", "less tokens", "be brief", or invokes /caveman. Also auto-triggers when token efficiency is requested.
+[فایل مهارت](https://github.com/JuliusBrussee/caveman/blob/main/skills/caveman/SKILL.md) · [English](/skills/caveman)
 
-## نوع
-
-مهارت Agent
+پاسخ را کوتاه کنید و نام‌ها، دستورها و جزئیات فنی را دقیق نگه دارید.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/caveman](/skills/caveman).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`.
 
-## نمونه استفاده
+```bash
+npx skills add JuliusBrussee/caveman --skill caveman --agent cursor
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `caveman` را صریح اجرا کند.
-
-## لینک انگلیسی
-
-[English page](/skills/caveman)
+> `caveman` علت شکست ساخت پروژه را در دو خط خلاصه کن. کد خطا و دستوری را که به خطا خورده عیناً بیاور.

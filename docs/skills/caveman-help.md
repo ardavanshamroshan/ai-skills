@@ -1,28 +1,17 @@
 # `caveman-help`
 
-Quick-reference card for all caveman modes, skills, and commands. One-shot display, not a persistent mode. Trigger: /caveman-help, "caveman help", "what caveman commands", "how do I use caveman".
+[Skill source](https://github.com/JuliusBrussee/caveman/blob/main/skills/caveman-help/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/caveman-help)
 
-## Type
-
-Agent skill (`SKILL.md`)
+Look up Caveman modes and commands without changing the current mode.
 
 ## Install
 
+With Git and Node.js installed, run this command from the project root. For Codex, replace `cursor` with `codex`.
+
 ```bash
-# If published on skills.sh / GitHub:
-npx skills add <owner/repo> -g -y -s caveman-help
+npx skills add JuliusBrussee/caveman --skill caveman-help --agent cursor
 ```
 
-Check [skills.sh](https://skills.sh/) or the skill’s upstream repo for the exact package.
+## Example request
 
-## Usage
-
-Ask the agent to use `caveman-help` explicitly, or use the skill’s documented trigger / `$` / `/` command.
-
-## Locations on this machine
-
-`agents`
-
-## Status
-
-Installed locally. Expand this page with project-specific samples as you use it.
+> `caveman-help` Show me how to turn on short replies and return to normal replies.

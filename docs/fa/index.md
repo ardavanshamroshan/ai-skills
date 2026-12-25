@@ -57,13 +57,13 @@ lessons:
     link: /fa/skills/farsi-rtl-responses
   - title: Model Routing
     details: پیشنهاد مدل را با نیازهای کار مقایسه کنید و سطح استدلال را خودتان انتخاب کنید.
-    link: https://github.com/ardavanshamroshan/model-routing
+    link: /fa/skills/model-routing
   - title: Skill در برابر Rule و CLI
     details: فرق دستورالعمل، ابزار اجرایی، و قانون همیشه‌روشن.
     link: /fa/getting-started
   - title: مهارت‌های دیگر توسعه‌دهندگان
-    details: Context7، deslop/unslop، grilling و code-review، Playwright، Strix، SkillUI.
-    link: /fa/skills/find-docs
+    details: در فهرست مهارت‌ها، ابزارهای طراحی، بازبینی کد و جست‌وجوی مستندات را بر اساس کاربردشان پیدا کنید.
+    link: /fa/catalog
   - title: پایپ‌لاین UI
     details: رابط کاربری را از روی نمونه بسازید و در مرورگر بررسی کنید.
     link: /fa/workflows/ui-pipeline

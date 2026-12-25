@@ -1,20 +1,17 @@
-# gsap-performance
+# `gsap-performance`
 
-Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or when the user asks about animation performance, FPS, or smooth 60fps.
+[فایل مهارت](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-performance/SKILL.md) · [English](/skills/gsap-performance)
 
-## نوع
-
-مهارت Agent
+بخش‌هایی از پویانمایی را پیدا کنید که مرورگر را به محاسبهٔ مکرر چیدمان وادار می‌کنند.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/gsap-performance](/skills/gsap-performance).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`.
 
-## نمونه استفاده
+```bash
+npx skills add greensock/gsap-skills --skill gsap-performance --agent cursor
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `gsap-performance` را صریح اجرا کند.
-
-## لینک انگلیسی
-
-[English page](/skills/gsap-performance)
+> `gsap-performance` بررسی کن کدام بخش حرکت، ابعاد صفحه را مرتب می‌خواند. آیا می‌توان به‌جای تغییر left از transform استفاده کرد؟

@@ -1,20 +1,17 @@
-# gsap-plugins
+# `gsap-plugins`
 
-Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and physics plugins, CustomEase, EasePack, CustomWiggle, CustomBounce, GSDevTools. Use when the user asks about a GSAP plugin, scroll-to, flip animations, draggable, SVG drawing, or plugin registration.
+[فایل مهارت](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-plugins/SKILL.md) · [English](/skills/gsap-plugins)
 
-## نوع
-
-مهارت Agent
+برای جلوهٔ مورد نظر، افزونهٔ مناسب GSAP را انتخاب و ثبت کنید.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/gsap-plugins](/skills/gsap-plugins).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`.
 
-## نمونه استفاده
+```bash
+npx skills add greensock/gsap-skills --skill gsap-plugins --agent cursor
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `gsap-plugins` را صریح اجرا کند.
-
-## لینک انگلیسی
-
-[English page](/skills/gsap-plugins)
+> `gsap-plugins` نحوهٔ ثبت ScrollToPlugin و پیمایش تا بخش مورد نظر زیر سربرگ ثابت را نشان بده.

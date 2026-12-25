@@ -2,6 +2,7 @@
 
 ## Skill guides
 
+- [Laravel Quality](/skills/laravel-quality) — Explore ten Laravel and PHP skills and trace query counts for an order list.
 - [FastAPI Quality](/skills/fastapi-quality) — Explore eight Python and FastAPI skills. Start by checking an async route for blocking calls.
 - [Persian Content & RTL UI](/skills/persian-rtl-ui) — Fix Persian spacing and check that commands and paths stay readable in a right-to-left interface.
 
@@ -27,13 +28,13 @@ Paths: `~/.agents/skills`, `~/.cursor/skills`.
 
 | Skill | Description | Where |
 | --- | --- | --- |
-| [`banner-design`](/skills/banner-design) | Design banners for social media, ads, website heroes, creative assets, and print.… | `agents, cursor` |
-| [`brand`](/skills/brand) | Brand voice, visual identity, messaging frameworks, asset management, brand consistency.… | `agents, cursor` |
-| [`design`](/skills/design) | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation… | `agents, cursor` |
-| [`design-system`](/skills/design-system) | Token architecture, component specifications, and slide generation. Three-layer tokens… | `agents, cursor` |
-| [`slides`](/skills/slides) | Create strategic HTML presentations with Chart.js, design tokens, responsive layouts,… | `agents, cursor` |
+| [`banner-design`](/skills/banner-design) | Plan a banner around its message, dimensions and placement. | `agents, cursor` |
+| [`brand`](/skills/brand) | Define a consistent voice, visual identity and vocabulary for a product. | `agents, cursor` |
+| [`design`](/skills/design) | Translate brand choices into a visual direction for a product interface. | `agents, cursor` |
+| [`design-system`](/skills/design-system) | Define reusable design tokens and document how components use them in each state. | `agents, cursor` |
+| [`slides`](/skills/slides) | Build responsive HTML presentations with charts and consistent typography. | `agents, cursor` |
 | [`skillui`](/skills/skillui) | Extract a complete design system from any website, local directory, or public GitHub… | `agents, cursor` |
-| [`ui-styling`](/skills/ui-styling) | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix… | `agents, cursor` |
+| [`ui-styling`](/skills/ui-styling) | Style accessible interface components with shadcn/ui and Tailwind CSS. | `agents, cursor` |
 | [`ui-ux-pro-max`](/skills/ui-ux-pro-max) | UI/UX design intelligence for web, mobile, and desktop. This skill should be used when… | `agents, cursor` |
 | [`deslop`](/skills/deslop) | Remove AI-generated code slop and clean up code style | `agents, cursor` |
 | [`unslop`](/skills/unslop) | Cut AI tells from any writing. | `agents, cursor` |
@@ -43,7 +44,7 @@ Paths: `~/.agents/skills`, `~/.cursor/skills`.
 | Skill | Description | Where |
 | --- | --- | --- |
 | [`find-docs`](/skills/find-docs) | Retrieves up-to-date documentation, API references, and code examples for any developer… | `agents, cursor` |
-| [`find-skills`](/skills/find-skills) | Helps users discover and install agent skills when they ask questions like "how do I do… | `agents` |
+| [`find-skills`](/skills/find-skills) | Search for skills by task and inspect the source before choosing one. | `agents` |
 
 ## Browser & security
 
@@ -56,33 +57,33 @@ Paths: `~/.agents/skills`, `~/.cursor/skills`.
 
 | Skill | Description | Where |
 | --- | --- | --- |
-| [`gsap-core`](/skills/gsap-core) | Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration,… | `agents` |
-| [`gsap-frameworks`](/skills/gsap-frameworks) | Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping… | `agents` |
-| [`gsap-performance`](/skills/gsap-performance) | Official GSAP skill for performance — prefer transforms, avoid layout thrashing,… | `agents` |
-| [`gsap-plugins`](/skills/gsap-plugins) | Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother,… | `agents` |
-| [`gsap-react`](/skills/gsap-react) | Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when… | `agents` |
-| [`gsap-scrolltrigger`](/skills/gsap-scrolltrigger) | Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub,… | `agents` |
-| [`gsap-timeline`](/skills/gsap-timeline) | Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting,… | `agents` |
-| [`gsap-utils`](/skills/gsap-utils) | Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random,… | `agents` |
+| [`gsap-core`](/skills/gsap-core) | Choose a GSAP tween, easing curve and duration. | `agents` |
+| [`gsap-frameworks`](/skills/gsap-frameworks) | Tie GSAP animations to the component lifecycle in Vue, Svelte and other frameworks. | `agents` |
+| [`gsap-performance`](/skills/gsap-performance) | Find animation work that repeatedly forces the browser to calculate layout. | `agents` |
+| [`gsap-plugins`](/skills/gsap-plugins) | Choose and register a GSAP plugin for a specific effect. | `agents` |
+| [`gsap-react`](/skills/gsap-react) | Use `useGSAP` and refs to scope animations to a React component and clean up when it unmounts. | `agents` |
+| [`gsap-scrolltrigger`](/skills/gsap-scrolltrigger) | Connect animation progress to scrolling and choose when a section should stay pinned. | `agents` |
+| [`gsap-timeline`](/skills/gsap-timeline) | Sequence and overlap GSAP tweens using timeline labels and relative start times. | `agents` |
+| [`gsap-utils`](/skills/gsap-utils) | Use `gsap.utils` to constrain values, map ranges and interpolate between endpoints. | `agents` |
 
 ## Caveman
 
 | Skill | Description | Where |
 | --- | --- | --- |
-| [`cavecrew`](/skills/cavecrew) | Decision guide for delegating to caveman-style subagents. Tells the main thread WHEN to… | `agents` |
-| [`caveman`](/skills/caveman) | Ultra-compressed communication mode. Cuts token usage ~75% by speaking like caveman… | `agents` |
-| [`caveman-commit`](/skills/caveman-commit) | Ultra-compressed commit message generator. Cuts noise from commit messages while… | `agents` |
-| [`caveman-compress`](/skills/caveman-compress) | Compress natural language memory files (CLAUDE.md, todos, preferences) into caveman… | `agents` |
-| [`caveman-help`](/skills/caveman-help) | Quick-reference card for all caveman modes, skills, and commands. One-shot display, not… | `agents` |
-| [`caveman-review`](/skills/caveman-review) | Ultra-compressed code review comments. Cuts noise from PR feedback while preserving the… | `agents` |
-| [`caveman-stats`](/skills/caveman-stats) | Show real token usage and estimated savings for the current session. Reads directly from… | `agents` |
+| [`cavecrew`](/skills/cavecrew) | Decide which parts of a task suit a separate investigator, builder or reviewer. | `agents` |
+| [`caveman`](/skills/caveman) | Get a concise answer that retains exact commands, identifiers and technical details. | `agents` |
+| [`caveman-commit`](/skills/caveman-commit) | Draft a short message in Conventional Commits format from a diff. | `agents` |
+| [`caveman-compress`](/skills/caveman-compress) | Shorten project notes while preserving instructions. | `agents` |
+| [`caveman-help`](/skills/caveman-help) | Look up Caveman modes and commands without changing the current mode. | `agents` |
+| [`caveman-review`](/skills/caveman-review) | Turn review feedback into one line per finding with the location, problem and suggested fix. | `agents` |
+| [`caveman-stats`](/skills/caveman-stats) | Check recorded token usage for a Claude Code session. | `agents` |
 
 ## Local / custom
 
 | Skill | Description | Where |
 | --- | --- | --- |
-| [`farsi-rtl-responses`](/skills/farsi-rtl-responses) | Reply in Farsi (Persian) with RTL prose and strict LTR separation for shell, code, and… | `cursor` |
-| [`model-routing`](/skills/model-routing) | Apply token-conscious GPT Codex model and reasoning selection. Use when the user invokes… | `cursor` |
+| [`farsi-rtl-responses`](/skills/farsi-rtl-responses) | Keep Persian replies readable by separating right-to-left explanations from left-to-right code, commands and paths. | `cursor` |
+| [`model-routing`](/skills/model-routing) | Choose a Codex model and reasoning level based on the scope of the task and the cost of a mistake. | `cursor` |
 
 ## Rules (not skills)
 

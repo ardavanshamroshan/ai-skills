@@ -1,20 +1,17 @@
-# brand
+# `brand`
 
-Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.
+[فایل مهارت](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/brand/SKILL.md) · [English](/skills/brand)
 
-## نوع
-
-مهارت Agent
+لحن، هویت بصری و واژگان یکدست برای محصول تعریف کنید.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/brand](/skills/brand).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`.
 
-## نمونه استفاده
+```bash
+npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill brand --agent cursor
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `brand` را صریح اجرا کند.
-
-## لینک انگلیسی
-
-[English page](/skills/brand)
+> `brand` ایمیل خوشامدگویی را با راهنمای لحن ما مقایسه کن و فقط جمله‌های بیش از حد رسمی را بازنویسی کن.

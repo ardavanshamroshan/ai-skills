@@ -1,28 +1,17 @@
 # `caveman-review`
 
-Ultra-compressed code review comments. Cuts noise from PR feedback while preserving the actionable signal. Each comment is one line: location, problem, fix. Use when user says "review this PR", "code review", "review the diff", "/review", or invokes /caveman-review. Auto-triggers when reviewing pull requests.
+[Skill source](https://github.com/JuliusBrussee/caveman/blob/main/skills/caveman-review/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/caveman-review)
 
-## Type
-
-Agent skill (`SKILL.md`)
+Turn review feedback into one line per finding with the location, problem and suggested fix.
 
 ## Install
 
+With Git and Node.js installed, run this command from the project root. For Codex, replace `cursor` with `codex`.
+
 ```bash
-# If published on skills.sh / GitHub:
-npx skills add <owner/repo> -g -y -s caveman-review
+npx skills add JuliusBrussee/caveman --skill caveman-review --agent cursor
 ```
 
-Check [skills.sh](https://skills.sh/) or the skill’s upstream repo for the exact package.
+## Example request
 
-## Usage
-
-Ask the agent to use `caveman-review` explicitly, or use the skill’s documented trigger / `$` / `/` command.
-
-## Locations on this machine
-
-`agents`
-
-## Status
-
-Installed locally. Expand this page with project-specific samples as you use it.
+> `caveman-review` Review this diff for empty-list handling. Give the file and line for each issue.

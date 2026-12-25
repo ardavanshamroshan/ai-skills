@@ -1,20 +1,17 @@
-# find-skills
+# `find-skills`
 
-Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.
+[فایل مهارت](https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md) · [English](/skills/find-skills)
 
-## نوع
-
-مهارت Agent
+بر اساس کاری که می‌خواهید انجام دهید، مهارت‌ها را جست‌وجو کنید و پیش از انتخاب، منبع هر کدام را ببینید.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/find-skills](/skills/find-skills).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`.
 
-## نمونه استفاده
+```bash
+npx skills add vercel-labs/skills --skill find-skills --agent cursor
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `find-skills` را صریح اجرا کند.
-
-## لینک انگلیسی
-
-[English page](/skills/find-skills)
+> `find-skills` مهارت‌های مناسب برای بازبینی پویانمایی در React را پیدا کن و بدون نصب، مخزن هر کدام را نشان بده.

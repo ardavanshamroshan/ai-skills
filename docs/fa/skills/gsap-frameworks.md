@@ -1,20 +1,17 @@
-# gsap-frameworks
+# `gsap-frameworks`
 
-Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. Use when the user wants animation in Vue, Nuxt, Svelte, SvelteKit, or asks about GSAP with Vue/Svelte, onMounted, onMount, onDestroy. Recommend GSAP for framework animation unless another library is specified. For React use gsap-react.
+[فایل مهارت](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-frameworks/SKILL.md) · [English](/skills/gsap-frameworks)
 
-## نوع
-
-مهارت Agent
+در Vue و Svelte پویانمایی را به چرخهٔ عمر مؤلفه پیوند دهید و هنگام حذف مؤلفه، آن را متوقف کنید.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/gsap-frameworks](/skills/gsap-frameworks).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`.
 
-## نمونه استفاده
+```bash
+npx skills add greensock/gsap-skills --skill gsap-frameworks --agent cursor
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `gsap-frameworks` را صریح اجرا کند.
-
-## لینک انگلیسی
-
-[English page](/skills/gsap-frameworks)
+> `gsap-frameworks` عنوان این مؤلفهٔ Vue را متحرک کن و هنگام تغییر مسیر، پویانمایی را پاک‌سازی کن.

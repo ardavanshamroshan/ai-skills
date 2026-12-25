@@ -2,95 +2,96 @@
 
 ## راهنماهای مهارت‌ها
 
+- [Laravel Quality](/fa/skills/laravel-quality) — با ده مهارت لاراول و PHP آشنا شوید و تعداد کوئری‌های یک فهرست سفارش را بررسی کنید.
 - [FastAPI Quality](/fa/skills/fastapi-quality) — با هشت مهارت برای پایتون و FastAPI آشنا شوید و یک مسیر ناهمگام را از نظر عملیات مسدودکننده بررسی کنید.
 - [Persian Content & RTL UI](/fa/skills/persian-rtl-ui) — نیم‌فاصله‌ها را اصلاح کنید و خوانایی متن فارسی را کنار دستورها و مسیر فایل‌ها بسنجید.
 
 ## مهارت‌های نصب‌شده
 
-مهارت‌های نصب‌شده: **38**.
+در این فهرست **۳۸ مهارت** نصب‌شده را می‌بینید.
 
-## Engineering & planning
+## مهندسی و برنامه‌ریزی {#engineering-planning}
 
-| Skill | Description | Where |
+| مهارت | کاربرد | محل نصب |
 | --- | --- | --- |
-| [`code-review`](/fa/skills/code-review) | Review the changes since a fixed point (commit, branch, tag, or merge-base) along two… | `agents` |
-| [`grill-me`](/fa/skills/grill-me) | A relentless interview to sharpen a plan or design. | `agents` |
-| [`grill-with-docs`](/fa/skills/grill-with-docs) | A relentless interview to sharpen a plan or design, which also creates docs (ADR's and… | `agents` |
-| [`grilling`](/fa/skills/grilling) | Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to… | `agents` |
-| [`handoff`](/fa/skills/handoff) | Compact the current conversation into a handoff document for another agent to pick up. | `agents` |
-| [`domain-modeling`](/fa/skills/domain-modeling) | Build and sharpen a project's domain model. Use when discussing codebase terminology,… | `agents` |
-| [`setup-matt-pocock-skills`](/fa/skills/setup-matt-pocock-skills) | Configure this repo for the engineering skills: set up its issue tracker, triage label… | `agents` |
+| [`code-review`](/fa/skills/code-review) | تغییرات کد را نسبت به یک کامیت، شاخه یا برچسب مشخص بازبینی کنید. | `agents` |
+| [`grill-me`](/fa/skills/grill-me) | با پاسخ به پرسش‌های دقیق، ابهام‌های طرح را برطرف کنید. | `agents` |
+| [`grill-with-docs`](/fa/skills/grill-with-docs) | تصمیم‌های طراحی را در جریان پرسش و پاسخ مستند کنید. | `agents` |
+| [`grilling`](/fa/skills/grilling) | فرض‌های پشت یک تصمیم یا ایده را با پرسش‌های پی‌درپی بررسی کنید. | `agents` |
+| [`handoff`](/fa/skills/handoff) | خلاصهٔ گفت‌وگو و کارهای باقی‌مانده را برای ادامهٔ کار به ایجنت دیگری بسپارید. | `agents` |
+| [`domain-modeling`](/fa/skills/domain-modeling) | مفاهیم اصلی پروژه، نام آن‌ها و ارتباطشان را مشخص کنید. | `agents` |
+| [`setup-matt-pocock-skills`](/fa/skills/setup-matt-pocock-skills) | مخزن و ابزار پیگیری کارها را برای مهارت‌های مهندسی آماده کنید. | `agents` |
 
-## Design & UI
+## طراحی و رابط کاربری {#design-ui}
 
-| Skill | Description | Where |
+| مهارت | کاربرد | محل نصب |
 | --- | --- | --- |
-| [`banner-design`](/fa/skills/banner-design) | Design banners for social media, ads, website heroes, creative assets, and print.… | `agents, cursor` |
-| [`brand`](/fa/skills/brand) | Brand voice, visual identity, messaging frameworks, asset management, brand consistency.… | `agents, cursor` |
-| [`design`](/fa/skills/design) | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation… | `agents, cursor` |
-| [`design-system`](/fa/skills/design-system) | Token architecture, component specifications, and slide generation. Three-layer tokens… | `agents, cursor` |
-| [`slides`](/fa/skills/slides) | Create strategic HTML presentations with Chart.js, design tokens, responsive layouts,… | `agents, cursor` |
-| [`skillui`](/fa/skills/skillui) | Extract a complete design system from any website, local directory, or public GitHub… | `agents, cursor` |
-| [`ui-styling`](/fa/skills/ui-styling) | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix… | `agents, cursor` |
-| [`ui-ux-pro-max`](/fa/skills/ui-ux-pro-max) | UI/UX design intelligence for web, mobile, and desktop. This skill should be used when… | `agents, cursor` |
-| [`deslop`](/fa/skills/deslop) | Remove AI-generated code slop and clean up code style | `agents, cursor` |
-| [`unslop`](/fa/skills/unslop) | Cut AI tells from any writing. | `agents, cursor` |
+| [`banner-design`](/fa/skills/banner-design) | چیدمان بنر را متناسب با پیام، ابعاد و محل نمایش آن طراحی کنید. | `agents, cursor` |
+| [`brand`](/fa/skills/brand) | لحن، هویت بصری و واژگان یکدست برای محصول تعریف کنید. | `agents, cursor` |
+| [`design`](/fa/skills/design) | بر اساس هویت بصری برند، رنگ، تایپوگرافی و چیدمان رابط محصول را انتخاب کنید. | `agents, cursor` |
+| [`design-system`](/fa/skills/design-system) | مقادیر مشترک طراحی را تعریف کنید و کاربرد آن‌ها را در حالت‌های مختلف هر مؤلفه مستند کنید. | `agents, cursor` |
+| [`slides`](/fa/skills/slides) | ارائه‌های واکنش‌گرا را با HTML، نمودارها و تایپوگرافی یکدست بسازید. | `agents, cursor` |
+| [`skillui`](/fa/skills/skillui) | رنگ‌ها، تایپوگرافی و الگوهای طراحی را از یک سایت یا پروژه استخراج کنید. | `agents, cursor` |
+| [`ui-styling`](/fa/skills/ui-styling) | با ابزارهای shadcn/ui و Tailwind CSS ظاهر مؤلفه‌ها را با رعایت دسترس‌پذیری تنظیم کنید. | `agents, cursor` |
+| [`ui-ux-pro-max`](/fa/skills/ui-ux-pro-max) | رابط و تجربهٔ کاربری را برای وب، موبایل و دسکتاپ طراحی کنید. | `agents, cursor` |
+| [`deslop`](/fa/skills/deslop) | کد اضافی تولیدشده با هوش مصنوعی را حذف و سبک کدنویسی را یکدست کنید. | `agents, cursor` |
+| [`unslop`](/fa/skills/unslop) | عبارت‌های کلیشه‌ای را از متن حذف کنید. | `agents, cursor` |
 
-## Docs & discovery
+## مستندات و جست‌وجو {#docs-discovery}
 
-| Skill | Description | Where |
+| مهارت | کاربرد | محل نصب |
 | --- | --- | --- |
-| [`find-docs`](/fa/skills/find-docs) | Retrieves up-to-date documentation, API references, and code examples for any developer… | `agents, cursor` |
-| [`find-skills`](/fa/skills/find-skills) | Helps users discover and install agent skills when they ask questions like "how do I do… | `agents` |
+| [`find-docs`](/fa/skills/find-docs) | مستندات و نمونه‌کدهای به‌روز کتابخانه‌ها را پیدا کنید. | `agents, cursor` |
+| [`find-skills`](/fa/skills/find-skills) | بر اساس کاری که می‌خواهید انجام دهید، مهارت‌ها را جست‌وجو کنید و پیش از انتخاب، منبع هر کدام را ببینید. | `agents` |
 
-## Browser & security
+## مرورگر و امنیت {#browser-security}
 
-| Skill | Description | Where |
+| مهارت | کاربرد | محل نصب |
 | --- | --- | --- |
-| [`playwright-cli`](/fa/skills/playwright-cli) | Automate browser interactions, test web pages and work with Playwright tests. | `agents, cursor` |
-| [`penetration-testing-with-strix`](/fa/skills/penetration-testing-with-strix) | Pentest a web app, API, codebase, repository, URL, domain, or IP with Strix — autonomous… | `agents, cursor` |
+| [`playwright-cli`](/fa/skills/playwright-cli) | تعامل با صفحه‌های وب و اجرای آزمون‌های مرورگر را خودکار کنید. | `agents, cursor` |
+| [`penetration-testing-with-strix`](/fa/skills/penetration-testing-with-strix) | معرفی ابزار Strix برای ارزیابی امنیت. | `agents, cursor` |
 
 ## GSAP
 
-| Skill | Description | Where |
+| مهارت | کاربرد | محل نصب |
 | --- | --- | --- |
-| [`gsap-core`](/fa/skills/gsap-core) | Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration,… | `agents` |
-| [`gsap-frameworks`](/fa/skills/gsap-frameworks) | Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping… | `agents` |
-| [`gsap-performance`](/fa/skills/gsap-performance) | Official GSAP skill for performance — prefer transforms, avoid layout thrashing,… | `agents` |
-| [`gsap-plugins`](/fa/skills/gsap-plugins) | Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother,… | `agents` |
-| [`gsap-react`](/fa/skills/gsap-react) | Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when… | `agents` |
-| [`gsap-scrolltrigger`](/fa/skills/gsap-scrolltrigger) | Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub,… | `agents` |
-| [`gsap-timeline`](/fa/skills/gsap-timeline) | Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting,… | `agents` |
-| [`gsap-utils`](/fa/skills/gsap-utils) | Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random,… | `agents` |
+| [`gsap-core`](/fa/skills/gsap-core) | نوع حرکت، منحنی سرعت و مدت پویانمایی را در GSAP انتخاب کنید. | `agents` |
+| [`gsap-frameworks`](/fa/skills/gsap-frameworks) | در Vue و Svelte پویانمایی را به چرخهٔ عمر مؤلفه پیوند دهید و هنگام حذف مؤلفه، آن را متوقف کنید. | `agents` |
+| [`gsap-performance`](/fa/skills/gsap-performance) | بخش‌هایی از پویانمایی را پیدا کنید که مرورگر را به محاسبهٔ مکرر چیدمان وادار می‌کنند. | `agents` |
+| [`gsap-plugins`](/fa/skills/gsap-plugins) | برای جلوهٔ مورد نظر، افزونهٔ مناسب GSAP را انتخاب و ثبت کنید. | `agents` |
+| [`gsap-react`](/fa/skills/gsap-react) | با هوک `useGSAP` و ارجاع‌های React، پویانمایی را به یک مؤلفه محدود کنید و هنگام حذف مؤلفه آن را پاک‌سازی کنید. | `agents` |
+| [`gsap-scrolltrigger`](/fa/skills/gsap-scrolltrigger) | پیشرفت پویانمایی را با پیمایش صفحه هماهنگ کنید و زمان ثابت ماندن یک بخش را تعیین کنید. | `agents` |
+| [`gsap-timeline`](/fa/skills/gsap-timeline) | با برچسب‌ها و زمان شروع نسبی، ترتیب و هم‌پوشانی حرکت‌ها را در خط زمانی GSAP تنظیم کنید. | `agents` |
+| [`gsap-utils`](/fa/skills/gsap-utils) | با توابع `gsap.utils` مقادیر را محدود کنید، بازه‌ها را به هم تبدیل کنید و مقدارهای میانی را به دست آورید. | `agents` |
 
 ## Caveman
 
-| Skill | Description | Where |
+| مهارت | کاربرد | محل نصب |
 | --- | --- | --- |
-| [`cavecrew`](/fa/skills/cavecrew) | Decision guide for delegating to caveman-style subagents. Tells the main thread WHEN to… | `agents` |
-| [`caveman`](/fa/skills/caveman) | Ultra-compressed communication mode. Cuts token usage ~75% by speaking like caveman… | `agents` |
-| [`caveman-commit`](/fa/skills/caveman-commit) | Ultra-compressed commit message generator. Cuts noise from commit messages while… | `agents` |
-| [`caveman-compress`](/fa/skills/caveman-compress) | Compress natural language memory files (CLAUDE.md, todos, preferences) into caveman… | `agents` |
-| [`caveman-help`](/fa/skills/caveman-help) | Quick-reference card for all caveman modes, skills, and commands. One-shot display, not… | `agents` |
-| [`caveman-review`](/fa/skills/caveman-review) | Ultra-compressed code review comments. Cuts noise from PR feedback while preserving the… | `agents` |
-| [`caveman-stats`](/fa/skills/caveman-stats) | Show real token usage and estimated savings for the current session. Reads directly from… | `agents` |
+| [`cavecrew`](/fa/skills/cavecrew) | مشخص کنید کدام بخش کار را می‌توان به ایجنت دیگری برای بررسی، پیاده‌سازی یا بازبینی سپرد. | `agents` |
+| [`caveman`](/fa/skills/caveman) | پاسخ را کوتاه کنید و نام‌ها، دستورها و جزئیات فنی را دقیق نگه دارید. | `agents` |
+| [`caveman-commit`](/fa/skills/caveman-commit) | از روی تغییرات کد، یک پیام کوتاه برای کامیت با قالب Conventional Commits بنویسید. | `agents` |
+| [`caveman-compress`](/fa/skills/caveman-compress) | یادداشت‌های پروژه را بدون حذف دستورها کوتاه کنید. | `agents` |
+| [`caveman-help`](/fa/skills/caveman-help) | حالت‌ها و دستورهای Caveman را بدون تغییر حالت فعلی ببینید. | `agents` |
+| [`caveman-review`](/fa/skills/caveman-review) | برای هر ایراد کد، محل، شرح مشکل و راه‌حل پیشنهادی را در یک خط بنویسید. | `agents` |
+| [`caveman-stats`](/fa/skills/caveman-stats) | مصرف ثبت‌شدهٔ توکن‌ها را در نشست Claude Code ببینید. | `agents` |
 
-## Local / custom
+## مهارت‌های محلی و سفارشی {#local-custom}
 
-| Skill | Description | Where |
+| مهارت | کاربرد | محل نصب |
 | --- | --- | --- |
-| [`farsi-rtl-responses`](/fa/skills/farsi-rtl-responses) | Reply in Farsi (Persian) with RTL prose and strict LTR separation for shell, code, and… | `cursor` |
-| [`model-routing`](/fa/skills/model-routing) | Apply token-conscious GPT Codex model and reasoning selection. Use when the user invokes… | `cursor` |
+| [`farsi-rtl-responses`](/fa/skills/farsi-rtl-responses) | برای خوانایی پاسخ فارسی، توضیحات راست‌به‌چپ را از کد، دستور و مسیر فایل که چپ‌به‌راست نوشته می‌شوند جدا کنید. | `cursor` |
+| [`model-routing`](/fa/skills/model-routing) | برای انتخاب مدل و سطح استدلال در کدکس، دامنهٔ کار و پیامد اشتباه را در نظر بگیرید. | `cursor` |
 
 ## قوانین (Rules)
 
 | قانون | توضیح |
 | --- | --- |
-| [`context7`](/fa/rules/context7) | Fetch current library/framework docs via ctx7 CLI (pairs with find-docs). |
-| [`graphify`](/fa/rules/graphify) | Treat graphify-out as source of truth before reading source files. |
-| [`graphify-first-mode`](/fa/rules/graphify-first-mode) | Always-on Graphify-first exploration mode. |
-| [`caveman`](/fa/rules/caveman) | Ultra-compressed communication style. |
-| [`farsi-rtl-responses`](/fa/rules/farsi-rtl-responses) | Farsi primary replies with strict RTL/LTR separation. |
+| [`context7`](/fa/rules/context7) | مستندات به‌روز کتابخانه‌ها را با ابزار ctx7 دریافت کنید. |
+| [`graphify`](/fa/rules/graphify) | پیش از خواندن کد، خروجی graphify-out را بررسی کنید. |
+| [`graphify-first-mode`](/fa/rules/graphify-first-mode) | بررسی ساختار پروژه را همیشه با Graphify آغاز کنید. |
+| [`caveman`](/fa/rules/caveman) | پاسخ‌ها را تا حد امکان کوتاه نگه دارید. |
+| [`farsi-rtl-responses`](/fa/rules/farsi-rtl-responses) | متن فارسی را راست‌به‌چپ و کد و دستورها را چپ‌به‌راست بنویسید. |
 
 ## مهارت‌های پلاگین
 

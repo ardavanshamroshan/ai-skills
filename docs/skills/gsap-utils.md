@@ -1,28 +1,17 @@
 # `gsap-utils`
 
-Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp, mapRange, random, snap, toArray, wrap, or helper utilities in GSAP.
+[Skill source](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-utils/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/gsap-utils)
 
-## Type
-
-Agent skill (`SKILL.md`)
+Use `gsap.utils` to constrain values, map ranges and interpolate between endpoints.
 
 ## Install
 
+With Git and Node.js installed, run this command from the project root. For Codex, replace `cursor` with `codex`.
+
 ```bash
-# If published on skills.sh / GitHub:
-npx skills add <owner/repo> -g -y -s gsap-utils
+npx skills add greensock/gsap-skills --skill gsap-utils --agent cursor
 ```
 
-Check [skills.sh](https://skills.sh/) or the skill’s upstream repo for the exact package.
+## Example request
 
-## Usage
-
-Ask the agent to use `gsap-utils` explicitly, or use the skill’s documented trigger / `$` / `/` command.
-
-## Locations on this machine
-
-`agents`
-
-## Status
-
-Installed locally. Expand this page with project-specific samples as you use it.
+> `gsap-utils` Map a slider from 0–100 to an opacity of 0.3–1 and clamp out-of-range values.

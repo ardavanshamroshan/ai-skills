@@ -1,20 +1,19 @@
-# model-routing
+# Model Routing
 
-Apply token-conscious GPT Codex model and reasoning selection. Use when the user invokes $model-routing or asks which model or effort to use for a task.
+[فایل مهارت](https://github.com/ardavanshamroshan/model-routing/blob/main/model-routing/SKILL.md) · [English](/skills/model-routing)
 
-## نوع
-
-مهارت Agent
+برای انتخاب مدل و سطح استدلال در کدکس، دامنهٔ کار و پیامد اشتباه را در نظر بگیرید. تصمیم نهایی برای تغییر تنظیمات با شماست.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/model-routing](/skills/model-routing).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کرسر، به‌جای `codex` بنویسید `cursor`.
 
-## نمونه استفاده
+```bash
+npx skills add ardavanshamroshan/model-routing --skill model-routing --agent codex
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `model-routing` را صریح اجرا کند.
+> `model-routing` اصلاح یک غلط املایی را با پیدا کردن علت ثبت سفارش تکراری پس از چند تلاش هم‌زمان مقایسه کن. برای هر کار، مدل و سطح استدلال مناسب را با دلیل پیشنهاد بده.
 
-## لینک انگلیسی
-
-[English page](/skills/model-routing)
+برای ویرایش یک واژه معمولاً استدلال کمی لازم است. بررسی سفارش تکراری ممکن است به پیگیری چند درخواست و ترتیب ثبت آن‌ها در پایگاه داده نیاز داشته باشد. در این حالت، دلیل پیشنهاد سطح استدلال بالاتر را بررسی کنید.

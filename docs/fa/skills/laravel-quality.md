@@ -2,7 +2,7 @@
 
 [گیت‌هاب](https://github.com/ardavanshamroshan/laravel-quality) · [English](/skills/laravel-quality) · [مجوز MIT](https://github.com/ardavanshamroshan/laravel-quality/blob/main/LICENSE)
 
-این مجموعه را برای بازبینی و بهبود کدهای لاراول و PHP ساخته‌ام. هر یک از هشت مهارت را می‌توانید جداگانه نصب کنید. برای شروع، مهارت بازبینی تغییرات را امتحان کنید. این مهارت فقط گزارش می‌دهد و قرار نیست فایل‌ها را تغییر دهد.
+این مجموعه را برای بازبینی و بهبود کدهای لاراول و PHP ساخته‌ام. هر یک از ده مهارت را می‌توانید جداگانه نصب کنید. برای شروع، مهارت بازبینی تغییرات را امتحان کنید. این مهارت فقط گزارش می‌دهد و قرار نیست فایل‌ها را تغییر دهد.
 
 ## نصب مهارت بازبینی
 
@@ -20,7 +20,7 @@ npx skills add ardavanshamroshan/laravel-quality --skill laravel-quality-review 
 npx skills add ardavanshamroshan/laravel-quality --skill laravel-quality-review --agent cursor
 ```
 
-پس از نصب، گفت‌وگوی تازه‌ای در پروژه باز کنید. [راهنمای نصب دستی و نصب هر هشت مهارت](https://github.com/ardavanshamroshan/laravel-quality#install)
+پس از نصب، گفت‌وگوی تازه‌ای در پروژه باز کنید. [راهنمای نصب دستی و نصب هر ده مهارت](https://github.com/ardavanshamroshan/laravel-quality#install)
 
 ## چرا آزمایش با یک سفارش کافی نیست؟
 
@@ -38,6 +38,8 @@ $orders = Order::with('customer')->get();
 
 ## انتخاب مهارت
 
-برای بازبینی تغییرات از `review`، بررسی مسائل تکراری از `audit`، ساده‌سازی موضعی از `cleanup` و بازآرایی کد از `refactor` استفاده کنید. چهار مهارت دیگر برای بررسی سازگاری نسخه‌ها، مهاجرت رابط‌ها، پیاده‌سازی قواعد دسترسی و آموزش کاربرد دارند.
+برای بازبینی تغییرات از `review`، بررسی مسائل تکراری از `audit`، ساده‌سازی موضعی از `cleanup` و بازآرایی کد از `refactor` استفاده کنید. برای بهبود خوانایی بدون تغییر رفتار برنامه از `readable` و برای برنامه‌ریزی پوشش آزمون‌ها یا بررسی نتیجهٔ اجرای یک آزمون در محیط جداگانه از `test` استفاده کنید.
+
+با `modern` سازگاری نسخه‌ها را بررسی کنید و با `migrate` رفتار برنامه را هنگام مهاجرت حفظ کنید. برای پیاده‌سازی یک قاعدهٔ دسترسی مشخص از `security` و برای یادگیری با تمرین از `teach` کمک بگیرید.
 
 [فهرست مهارت‌ها](https://github.com/ardavanshamroshan/laravel-quality#skills) · [نمونه درخواست‌ها](https://github.com/ardavanshamroshan/laravel-quality/blob/main/docs/guide.md#prompts)

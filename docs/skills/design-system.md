@@ -1,28 +1,17 @@
 # `design-system`
 
-Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.
+[Skill source](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/design-system/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/design-system)
 
-## Type
-
-Agent skill (`SKILL.md`)
+Define reusable design tokens and document how components use them in each state.
 
 ## Install
 
+With Git and Node.js installed, run this command from the project root. For Codex, replace `cursor` with `codex`.
+
 ```bash
-# If published on skills.sh / GitHub:
-npx skills add <owner/repo> -g -y -s design-system
+npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill design-system --agent cursor
 ```
 
-Check [skills.sh](https://skills.sh/) or the skill’s upstream repo for the exact package.
+## Example request
 
-## Usage
-
-Ask the agent to use `design-system` explicitly, or use the skill’s documented trigger / `$` / `/` command.
-
-## Locations on this machine
-
-`agents, cursor`
-
-## Status
-
-Installed locally. Expand this page with project-specific samples as you use it.
+> `design-system` Define color and spacing tokens for a button. Show the default, focused and disabled states.

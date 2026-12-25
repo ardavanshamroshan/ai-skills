@@ -1,20 +1,17 @@
-# banner-design
+# `banner-design`
 
-Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with AI-generated visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist, gradient, bold typography, photo-based, illustrated, geometric, retro, glassmorphism, 3D, neon, duotone, editorial, collage. Uses ui-ux-pro-max, frontend-design, ai-artist, ai-multimodal skills.
+[فایل مهارت](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/banner-design/SKILL.md) · [English](/skills/banner-design)
 
-## نوع
-
-مهارت Agent
+چیدمان بنر را متناسب با پیام، ابعاد و محل نمایش آن طراحی کنید.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/banner-design](/skills/banner-design).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`.
 
-## نمونه استفاده
+```bash
+npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill banner-design --agent cursor
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `banner-design` را صریح اجرا کند.
-
-## لینک انگلیسی
-
-[English page](/skills/banner-design)
+> `banner-design` این اعلان کارگاه را برای بنر افقی وب و پست مربعی آماده کن. تاریخ در هر دو خوانا باشد.

@@ -1,20 +1,17 @@
-# ui-styling
+# `ui-styling`
 
-Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications.
+[فایل مهارت](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-styling/SKILL.md) · [English](/skills/ui-styling)
 
-## نوع
-
-مهارت Agent
+با ابزارهای shadcn/ui و Tailwind CSS ظاهر مؤلفه‌ها را با رعایت دسترس‌پذیری تنظیم کنید.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/ui-styling](/skills/ui-styling).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`.
 
-## نمونه استفاده
+```bash
+npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill ui-styling --agent cursor
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `ui-styling` را صریح اجرا کند.
-
-## لینک انگلیسی
-
-[English page](/skills/ui-styling)
+> `ui-styling` فرم ثبت‌نام را طوری طراحی کن که فوکوس صفحه‌کلید دیده شود و هر خطا توضیح متنی داشته باشد.

@@ -1,20 +1,19 @@
-# farsi-rtl-responses
+# Farsi RTL Responses
 
-Reply in Farsi (Persian) with RTL prose and strict LTR separation for shell, code, and paths. Use when the user writes in Farsi, asks for RTL answers, bilingual Farsi/English replies, or readable Persian formatting in Cursor.
+[فایل مهارت](https://github.com/ardavanshamroshan/ai-skills/blob/main/farsi-rtl-responses/SKILL.md) · [English](/skills/farsi-rtl-responses)
 
-## نوع
-
-مهارت Agent
+برای خوانایی پاسخ فارسی، توضیحات راست‌به‌چپ را از کد، دستور و مسیر فایل که چپ‌به‌راست نوشته می‌شوند جدا کنید.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/farsi-rtl-responses](/skills/farsi-rtl-responses).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`.
 
-## نمونه استفاده
+```bash
+npx skills add ardavanshamroshan/ai-skills --skill farsi-rtl-responses --agent cursor
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `farsi-rtl-responses` را صریح اجرا کند.
+> `farsi-rtl-responses` مراحل ساخت پروژه را به فارسی توضیح بده. هر دستور ترمینال را در یک بلوک کد جداگانه بیاور و مسیر فایل‌ها را عیناً حفظ کن.
 
-## لینک انگلیسی
-
-[English page](/skills/farsi-rtl-responses)
+برای بررسی چیدمان صفحه، [راهنمای محتوای فارسی و رابط راست‌به‌چپ](/fa/skills/persian-rtl-ui) را ببینید.

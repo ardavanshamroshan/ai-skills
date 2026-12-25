@@ -1,28 +1,17 @@
 # `gsap-timeline`
 
-Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing keyframes, or when the user asks about animation sequencing, timelines, or animation order (in GSAP or when recommending a library that supports timelines).
+[Skill source](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-timeline/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/gsap-timeline)
 
-## Type
-
-Agent skill (`SKILL.md`)
+Sequence and overlap GSAP tweens using timeline labels and relative start times.
 
 ## Install
 
+With Git and Node.js installed, run this command from the project root. For Codex, replace `cursor` with `codex`.
+
 ```bash
-# If published on skills.sh / GitHub:
-npx skills add <owner/repo> -g -y -s gsap-timeline
+npx skills add greensock/gsap-skills --skill gsap-timeline --agent cursor
 ```
 
-Check [skills.sh](https://skills.sh/) or the skill’s upstream repo for the exact package.
+## Example request
 
-## Usage
-
-Ask the agent to use `gsap-timeline` explicitly, or use the skill’s documented trigger / `$` / `/` command.
-
-## Locations on this machine
-
-`agents`
-
-## Status
-
-Installed locally. Expand this page with project-specific samples as you use it.
+> `gsap-timeline` Start the caption 0.2 seconds before the image finishes fading in.

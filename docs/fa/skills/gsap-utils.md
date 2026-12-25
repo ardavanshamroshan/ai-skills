@@ -1,20 +1,17 @@
-# gsap-utils
+# `gsap-utils`
 
-Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp, mapRange, random, snap, toArray, wrap, or helper utilities in GSAP.
+[فایل مهارت](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-utils/SKILL.md) · [English](/skills/gsap-utils)
 
-## نوع
-
-مهارت Agent
+با توابع `gsap.utils` مقادیر را محدود کنید، بازه‌ها را به هم تبدیل کنید و مقدارهای میانی را به دست آورید.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/gsap-utils](/skills/gsap-utils).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`.
 
-## نمونه استفاده
+```bash
+npx skills add greensock/gsap-skills --skill gsap-utils --agent cursor
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `gsap-utils` را صریح اجرا کند.
-
-## لینک انگلیسی
-
-[English page](/skills/gsap-utils)
+> `gsap-utils` بازهٔ صفر تا صد لغزنده را به بازهٔ ۰٫۳ تا ۱ برای کدری تبدیل کن و مقادیر خارج از بازه را به نزدیک‌ترین حد برسان.

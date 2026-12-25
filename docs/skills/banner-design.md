@@ -1,28 +1,17 @@
 # `banner-design`
 
-Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with AI-generated visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist, gradient, bold typography, photo-based, illustrated, geometric, retro, glassmorphism, 3D, neon, duotone, editorial, collage. Uses ui-ux-pro-max, frontend-design, ai-artist, ai-multimodal skills.
+[Skill source](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/banner-design/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/banner-design)
 
-## Type
-
-Agent skill (`SKILL.md`)
+Plan a banner around its message, dimensions and placement.
 
 ## Install
 
+With Git and Node.js installed, run this command from the project root. For Codex, replace `cursor` with `codex`.
+
 ```bash
-# If published on skills.sh / GitHub:
-npx skills add <owner/repo> -g -y -s banner-design
+npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill banner-design --agent cursor
 ```
 
-Check [skills.sh](https://skills.sh/) or the skill’s upstream repo for the exact package.
+## Example request
 
-## Usage
-
-Ask the agent to use `banner-design` explicitly, or use the skill’s documented trigger / `$` / `/` command.
-
-## Locations on this machine
-
-`agents, cursor`
-
-## Status
-
-Installed locally. Expand this page with project-specific samples as you use it.
+> `banner-design` Adapt this workshop announcement for a wide web banner and a square post. Keep the date legible.

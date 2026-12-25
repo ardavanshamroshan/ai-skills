@@ -1,20 +1,17 @@
-# design-system
+# `design-system`
 
-Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.
+[فایل مهارت](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/design-system/SKILL.md) · [English](/skills/design-system)
 
-## نوع
-
-مهارت Agent
+مقادیر مشترک طراحی را تعریف کنید و کاربرد آن‌ها را در حالت‌های مختلف هر مؤلفه مستند کنید.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/design-system](/skills/design-system).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`.
 
-## نمونه استفاده
+```bash
+npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill design-system --agent cursor
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `design-system` را صریح اجرا کند.
-
-## لینک انگلیسی
-
-[English page](/skills/design-system)
+> `design-system` رنگ و فاصله‌های مشترک دکمه را تعریف کن و حالت‌های عادی، دارای فوکوس و غیرفعال را نشان بده.

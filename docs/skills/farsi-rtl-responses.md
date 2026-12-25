@@ -1,28 +1,19 @@
-# `farsi-rtl-responses`
+# Farsi RTL Responses
 
-Reply in Farsi (Persian) with RTL prose and strict LTR separation for shell, code, and paths. Use when the user writes in Farsi, asks for RTL answers, bilingual Farsi/English replies, or readable Persian formatting in Cursor.
+[Skill source](https://github.com/ardavanshamroshan/ai-skills/blob/main/farsi-rtl-responses/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/farsi-rtl-responses)
 
-## Type
-
-Agent skill (`SKILL.md`)
+Keep Persian replies readable by separating right-to-left explanations from left-to-right code, commands and paths.
 
 ## Install
 
+With Git and Node.js installed, run this command from the project root. For Codex, replace `cursor` with `codex`.
+
 ```bash
-# If published on skills.sh / GitHub:
-npx skills add <owner/repo> -g -y -s farsi-rtl-responses
+npx skills add ardavanshamroshan/ai-skills --skill farsi-rtl-responses --agent cursor
 ```
 
-Check [skills.sh](https://skills.sh/) or the skill’s upstream repo for the exact package.
+## Example request
 
-## Usage
+> `farsi-rtl-responses` Explain the build steps in Persian. Put each terminal command in a separate code block and preserve the paths exactly.
 
-Ask the agent to use `farsi-rtl-responses` explicitly, or use the skill’s documented trigger / `$` / `/` command.
-
-## Locations on this machine
-
-`cursor`
-
-## Status
-
-Installed locally. Expand this page with project-specific samples as you use it.
+For page layout checks, see [Persian Content & RTL UI](/skills/persian-rtl-ui).

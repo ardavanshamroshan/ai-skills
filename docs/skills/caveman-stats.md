@@ -1,28 +1,17 @@
 # `caveman-stats`
 
-Show real token usage and estimated savings for the current session. Reads directly from the Claude Code session log — no AI estimation. Triggers on /caveman-stats. Output is injected by the mode-tracker hook; the model itself does not compute the numbers.
+[Skill source](https://github.com/JuliusBrussee/caveman/blob/main/skills/caveman-stats/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/caveman-stats)
 
-## Type
-
-Agent skill (`SKILL.md`)
+Check recorded token usage for a Claude Code session. Reporting by mode depends on the tracking data available in that session.
 
 ## Install
 
+With Git and Node.js installed, run this command from the project root. This example targets Claude Code.
+
 ```bash
-# If published on skills.sh / GitHub:
-npx skills add <owner/repo> -g -y -s caveman-stats
+npx skills add JuliusBrussee/caveman --skill caveman-stats --agent claude-code
 ```
 
-Check [skills.sh](https://skills.sh/) or the skill’s upstream repo for the exact package.
+## Example request
 
-## Usage
-
-Ask the agent to use `caveman-stats` explicitly, or use the skill’s documented trigger / `$` / `/` command.
-
-## Locations on this machine
-
-`agents`
-
-## Status
-
-Installed locally. Expand this page with project-specific samples as you use it.
+> `caveman-stats` Show the recorded output and cache reads for this session. Flag any missing measurements.

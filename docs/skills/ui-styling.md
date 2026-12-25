@@ -1,28 +1,17 @@
 # `ui-styling`
 
-Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications.
+[Skill source](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-styling/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/ui-styling)
 
-## Type
-
-Agent skill (`SKILL.md`)
+Style accessible interface components with shadcn/ui and Tailwind CSS.
 
 ## Install
 
+With Git and Node.js installed, run this command from the project root. For Codex, replace `cursor` with `codex`.
+
 ```bash
-# If published on skills.sh / GitHub:
-npx skills add <owner/repo> -g -y -s ui-styling
+npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill ui-styling --agent cursor
 ```
 
-Check [skills.sh](https://skills.sh/) or the skill’s upstream repo for the exact package.
+## Example request
 
-## Usage
-
-Ask the agent to use `ui-styling` explicitly, or use the skill’s documented trigger / `$` / `/` command.
-
-## Locations on this machine
-
-`agents, cursor`
-
-## Status
-
-Installed locally. Expand this page with project-specific samples as you use it.
+> `ui-styling` Style this sign-up form so keyboard focus is visible and errors have text labels.

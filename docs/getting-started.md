@@ -13,12 +13,12 @@ Handbook for **AI agent skills** on this machine — install, when to reach for 
 
 Installing a skill does **not** always install its CLI. Check each page’s “Separate CLI?” section.
 
-## Install model
+## Install a skill
 
-Preferred package manager for portable skills:
+With Git and Node.js installed, run this example from your project root to add [find-skills](/skills/find-skills) for Cursor. For Codex, replace `cursor` with `codex`. Review the selected source before confirming.
 
 ```bash
-npx skills@latest add <owner/repo> -g -y -s <skill-name> -a cursor
+npx skills add vercel-labs/skills --skill find-skills --agent cursor
 ```
 
 Useful flags:
@@ -29,7 +29,7 @@ Useful flags:
 - `-a cursor` — link for Cursor
 - `-l` — list skills in a repo without installing
 
-Discover skills: [skills.sh](https://skills.sh/) or `npx skills find <query>`.
+Discover skills: [skills.sh](https://skills.sh/) or `npx skills find design`.
 
 ## After install
 

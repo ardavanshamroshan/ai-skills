@@ -28,11 +28,11 @@ The [SQLite example](https://github.com/ardavanshamroshan/laravel-quality/tree/m
 
 ## Skills I built
 
-- [Laravel Quality](https://github.com/ardavanshamroshan/laravel-quality) includes eight independent Laravel and PHP skills for Codex and Cursor. [English quickstart](docs/skills/laravel-quality.md) · [راهنمای فارسی](docs/fa/skills/laravel-quality.md) · [Runnable Eloquent example](https://github.com/ardavanshamroshan/laravel-quality/tree/main/examples/orders)
+- [Laravel Quality](https://github.com/ardavanshamroshan/laravel-quality) includes ten independent Laravel and PHP skills for Codex and Cursor. [English quickstart](docs/skills/laravel-quality.md) · [راهنمای فارسی](docs/fa/skills/laravel-quality.md) · [Runnable Eloquent example](https://github.com/ardavanshamroshan/laravel-quality/tree/main/examples/orders)
 - [FastAPI Quality](https://github.com/ardavanshamroshan/fastapi-quality) includes eight skills for Python and FastAPI. [English guide](docs/skills/fastapi-quality.md) · [راهنمای فارسی](docs/fa/skills/fastapi-quality.md)
 - [Persian Content & RTL UI](https://github.com/ardavanshamroshan/persian-rtl-ui) covers Persian editing and right-to-left interfaces. [English guide](docs/skills/persian-rtl-ui.md) · [راهنمای فارسی](docs/fa/skills/persian-rtl-ui.md)
 - [Farsi RTL Responses](farsi-rtl-responses/) separates right-to-left explanations from left-to-right commands and code. See the [formatting example](farsi-rtl-responses/README.md).
-- [Model Routing](https://github.com/ardavanshamroshan/model-routing) recommends a model and reasoning level for a coding task. You control the final selection.
+- [Model Routing](https://github.com/ardavanshamroshan/model-routing) recommends a model and reasoning level for a coding task. You control the final selection. [English guide](docs/skills/model-routing.md) · [راهنمای فارسی](docs/fa/skills/model-routing.md)
 
 ## Workflows and third-party tools
 

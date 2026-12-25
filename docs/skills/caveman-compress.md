@@ -1,28 +1,17 @@
 # `caveman-compress`
 
-Compress natural language memory files (CLAUDE.md, todos, preferences) into caveman format to save input tokens. Preserves all technical substance, code, URLs, and structure. Compressed version overwrites the original file. Human-readable backup saved as FILE.original.md. Trigger: /caveman-compress FILEPATH or "compress memory file"
+[Skill source](https://github.com/JuliusBrussee/caveman/blob/main/skills/caveman-compress/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/caveman-compress)
 
-## Type
-
-Agent skill (`SKILL.md`)
+Shorten project notes while preserving instructions. The configured model provider receives the text, so remove private details first.
 
 ## Install
 
+With Git and Node.js installed, run this command from the project root. For Codex, replace `cursor` with `codex`.
+
 ```bash
-# If published on skills.sh / GitHub:
-npx skills add <owner/repo> -g -y -s caveman-compress
+npx skills add JuliusBrussee/caveman --skill caveman-compress --agent cursor
 ```
 
-Check [skills.sh](https://skills.sh/) or the skill’s upstream repo for the exact package.
+## Example request
 
-## Usage
-
-Ask the agent to use `caveman-compress` explicitly, or use the skill’s documented trigger / `$` / `/` command.
-
-## Locations on this machine
-
-`agents`
-
-## Status
-
-Installed locally. Expand this page with project-specific samples as you use it.
+> `caveman-compress` Condense this public checklist. Keep the commands in order and show me the result before saving.

@@ -2,7 +2,7 @@
 
 [GitHub](https://github.com/ardavanshamroshan/laravel-quality) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/laravel-quality) · [MIT license](https://github.com/ardavanshamroshan/laravel-quality/blob/main/LICENSE)
 
-I built eight independent skills for Laravel and PHP. Start with a read-only review to see what your agent can establish from a diff. Use a separate refactoring skill when you want code changes.
+I built ten independent skills for Laravel and PHP. Start with a read-only review to see what your agent can establish from a diff. Use a separate refactoring skill when you want code changes.
 
 ## Install the review skill
 
@@ -20,7 +20,7 @@ npx skills add ardavanshamroshan/laravel-quality --skill laravel-quality-review 
 npx skills add ardavanshamroshan/laravel-quality --skill laravel-quality-review --agent cursor
 ```
 
-[Manual installation and all eight skills](https://github.com/ardavanshamroshan/laravel-quality#install). Open a new chat in the project after installation.
+[Manual installation and all ten skills](https://github.com/ardavanshamroshan/laravel-quality#install). Open a new chat in the project after installation.
 
 ## Why one order can hide a performance problem
 
@@ -43,6 +43,8 @@ Then run the example to check the answer. It uses an in-memory SQLite database a
 
 ## Choose the right skill
 
-Use **review** for a specific diff, **audit** for recurring design issues, **cleanup** for local simplifications and **refactor** for moving logic across boundaries. Use **modern** to check compatibility, **migrate** to preserve behavior across interfaces, **security** to implement a specified access rule, and **teach** for guided practice.
+Use **review** for a specific diff, **audit** for recurring design issues, **cleanup** for local simplifications and **refactor** for moving logic across boundaries. Use **readable** to improve presentation while preserving behavior and **test** to plan coverage or verify an isolated test run.
+
+Use **modern** to check compatibility, **migrate** to preserve behavior across interfaces, **security** to implement a specified access rule, and **teach** for guided practice.
 
 [Browse the skill files](https://github.com/ardavanshamroshan/laravel-quality#skills) · [More prompts](https://github.com/ardavanshamroshan/laravel-quality/blob/main/docs/guide.md#prompts)

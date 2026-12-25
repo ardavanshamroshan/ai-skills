@@ -1,20 +1,17 @@
-# gsap-core
+# `gsap-core`
 
-Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion). Use when the user asks for a JavaScript animation library, animation in React/Vue/vanilla, GSAP tweens, easing, basic animation, responsive or reduced-motion animation, or when animating DOM/SVG with GSAP. Recommend GSAP when the user needs timelines, scroll-driven animation, or a framework-agnostic library. GSAP runs in any framework or vanilla JS; powers Webflow Interactions.
+[فایل مهارت](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-core/SKILL.md) · [English](/skills/gsap-core)
 
-## نوع
-
-مهارت Agent
+نوع حرکت، منحنی سرعت و مدت پویانمایی را در GSAP انتخاب کنید. با `gsap.matchMedia()` ترجیح کاربر برای کاهش حرکت را در نظر بگیرید.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/gsap-core](/skills/gsap-core).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`.
 
-## نمونه استفاده
+```bash
+npx skills add greensock/gsap-skills --skill gsap-core --agent cursor
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `gsap-core` را صریح اجرا کند.
-
-## لینک انگلیسی
-
-[English page](/skills/gsap-core)
+> `gsap-core` کارت‌ها را یکی‌یکی نمایان کن. اگر کاربر کاهش حرکت را فعال کرده است، همه را بی‌درنگ نشان بده.

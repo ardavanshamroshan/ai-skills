@@ -57,13 +57,13 @@ lessons:
     link: /skills/farsi-rtl-responses
   - title: Model Routing
     details: Compare a model recommendation with your task requirements before choosing a reasoning level.
-    link: https://github.com/ardavanshamroshan/model-routing
+    link: /skills/model-routing
   - title: Skill vs rule vs CLI
     details: Know what installs instructions, what installs executables, and what always-on rules change agent behavior.
     link: /getting-started
   - title: Third-party skills
-    details: Context7, deslop/unslop, grilling & code-review, Playwright, Strix, SkillUI, UI UX Pro Max.
-    link: /skills/find-docs
+    details: Browse the catalog by task to find tools for design, code review and documentation.
+    link: /catalog
   - title: UI pipeline
     details: Build an interface from a reference and check it in the browser.
     link: /workflows/ui-pipeline

@@ -1,20 +1,17 @@
-# caveman-review
+# `caveman-review`
 
-Ultra-compressed code review comments. Cuts noise from PR feedback while preserving the actionable signal. Each comment is one line: location, problem, fix. Use when user says "review this PR", "code review", "review the diff", "/review", or invokes /caveman-review. Auto-triggers when reviewing pull requests.
+[فایل مهارت](https://github.com/JuliusBrussee/caveman/blob/main/skills/caveman-review/SKILL.md) · [English](/skills/caveman-review)
 
-## نوع
-
-مهارت Agent
+برای هر ایراد کد، محل، شرح مشکل و راه‌حل پیشنهادی را در یک خط بنویسید.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/caveman-review](/skills/caveman-review).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`.
 
-## نمونه استفاده
+```bash
+npx skills add JuliusBrussee/caveman --skill caveman-review --agent cursor
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `caveman-review` را صریح اجرا کند.
-
-## لینک انگلیسی
-
-[English page](/skills/caveman-review)
+> `caveman-review` رفتار این تغییرات را برای فهرست خالی بررسی کن. برای هر ایراد، نام فایل و شمارهٔ خط را بنویس.

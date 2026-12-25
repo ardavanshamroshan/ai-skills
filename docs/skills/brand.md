@@ -1,28 +1,17 @@
 # `brand`
 
-Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.
+[Skill source](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/brand/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/brand)
 
-## Type
-
-Agent skill (`SKILL.md`)
+Define a consistent voice, visual identity and vocabulary for a product.
 
 ## Install
 
+With Git and Node.js installed, run this command from the project root. For Codex, replace `cursor` with `codex`.
+
 ```bash
-# If published on skills.sh / GitHub:
-npx skills add <owner/repo> -g -y -s brand
+npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill brand --agent cursor
 ```
 
-Check [skills.sh](https://skills.sh/) or the skill’s upstream repo for the exact package.
+## Example request
 
-## Usage
-
-Ask the agent to use `brand` explicitly, or use the skill’s documented trigger / `$` / `/` command.
-
-## Locations on this machine
-
-`agents, cursor`
-
-## Status
-
-Installed locally. Expand this page with project-specific samples as you use it.
+> `brand` Compare the welcome email with our style guide and rewrite only the lines that sound too formal.

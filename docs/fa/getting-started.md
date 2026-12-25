@@ -13,12 +13,14 @@
 
 نصب skill لزوماً CLI را نصب نمی‌کند.
 
-## نصب عمومی
+## نصب یک مهارت
+
+پس از نصب Git و Node.js، در پوشهٔ اصلی پروژه دستور زیر را اجرا کنید تا مهارت [find-skills](/fa/skills/find-skills) به کرسر اضافه شود. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`. پیش از تأیید، منبع مهارت را بررسی کنید.
 
 ```bash
-npx skills@latest add <owner/repo> -g -y -s <skill-name> -a cursor
+npx skills add vercel-labs/skills --skill find-skills --agent cursor
 ```
 
-بعد از نصب، **چت جدید** باز کن تا harness مهارت را ببیند.
+پس از نصب، گفت‌وگوی تازه‌ای باز کنید تا مهارت در دسترس باشد.
 
 جزئیات بیشتر و جدول ابزارها: نسخهٔ [English](/getting-started).

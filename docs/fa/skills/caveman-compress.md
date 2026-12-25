@@ -1,20 +1,17 @@
-# caveman-compress
+# `caveman-compress`
 
-Compress natural language memory files (CLAUDE.md, todos, preferences) into caveman format to save input tokens. Preserves all technical substance, code, URLs, and structure. Compressed version overwrites the original file. Human-readable backup saved as FILE.original.md. Trigger: /caveman-compress FILEPATH or "compress memory file"
+[فایل مهارت](https://github.com/JuliusBrussee/caveman/blob/main/skills/caveman-compress/SKILL.md) · [English](/skills/caveman-compress)
 
-## نوع
-
-مهارت Agent
+یادداشت‌های پروژه را بدون حذف دستورها کوتاه کنید. متن برای ارائه‌دهندهٔ مدل ارسال می‌شود، پس ابتدا اطلاعات خصوصی را حذف کنید.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/caveman-compress](/skills/caveman-compress).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`.
 
-## نمونه استفاده
+```bash
+npx skills add JuliusBrussee/caveman --skill caveman-compress --agent cursor
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `caveman-compress` را صریح اجرا کند.
-
-## لینک انگلیسی
-
-[English page](/skills/caveman-compress)
+> `caveman-compress` این فهرست عمومی را کوتاه کن. ترتیب دستورها را حفظ کن و پیش از ذخیره، نتیجه را نشان بده.

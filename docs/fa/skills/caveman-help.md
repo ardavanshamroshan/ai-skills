@@ -1,20 +1,17 @@
-# caveman-help
+# `caveman-help`
 
-Quick-reference card for all caveman modes, skills, and commands. One-shot display, not a persistent mode. Trigger: /caveman-help, "caveman help", "what caveman commands", "how do I use caveman".
+[فایل مهارت](https://github.com/JuliusBrussee/caveman/blob/main/skills/caveman-help/SKILL.md) · [English](/skills/caveman-help)
 
-## نوع
-
-مهارت Agent
+حالت‌ها و دستورهای Caveman را بدون تغییر حالت فعلی ببینید.
 
 ## نصب
 
-جزئیات نصب را در نسخهٔ انگلیسی ببینید: [/caveman-help](/skills/caveman-help).
+پس از نصب Git و Node.js، دستور زیر را در پوشهٔ اصلی پروژه اجرا کنید. برای نصب در کدکس، به‌جای `cursor` بنویسید `codex`.
 
-## نمونه استفاده
+```bash
+npx skills add JuliusBrussee/caveman --skill caveman-help --agent cursor
+```
 
+## نمونهٔ درخواست
 
-از ایجنت بخواه `caveman-help` را صریح اجرا کند.
-
-## لینک انگلیسی
-
-[English page](/skills/caveman-help)
+> `caveman-help` نشان بده چطور پاسخ کوتاه را فعال کنم و دوباره به حالت معمول برگردم.

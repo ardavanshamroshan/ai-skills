@@ -1,28 +1,17 @@
 # `slides`
 
-Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.
+[Skill source](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/slides/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/slides)
 
-## Type
-
-Agent skill (`SKILL.md`)
+Build responsive HTML presentations with charts and consistent typography.
 
 ## Install
 
+With Git and Node.js installed, run this command from the project root. For Codex, replace `cursor` with `codex`.
+
 ```bash
-# If published on skills.sh / GitHub:
-npx skills add <owner/repo> -g -y -s slides
+npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill slides --agent cursor
 ```
 
-Check [skills.sh](https://skills.sh/) or the skill’s upstream repo for the exact package.
+## Example request
 
-## Usage
-
-Ask the agent to use `slides` explicitly, or use the skill’s documented trigger / `$` / `/` command.
-
-## Locations on this machine
-
-`agents, cursor`
-
-## Status
-
-Installed locally. Expand this page with project-specific samples as you use it.
+> `slides` Turn these quarterly figures into three slides. Label each axis and include the units.
