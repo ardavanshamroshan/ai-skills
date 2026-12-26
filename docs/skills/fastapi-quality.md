@@ -2,6 +2,10 @@
 
 [GitHub](https://github.com/ardavanshamroshan/fastapi-quality) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/fastapi-quality)
 
+I built eight Python and FastAPI skills to follow a request across routes, services and database calls. A review of one endpoint can reveal a repeated query. An audit can show whether the same pattern appears in other modules. Both leave the code untouched.
+
+Use `cleanup` to simplify local code and `refactor` to separate shared logic or change how I/O runs. Compare response fields, status codes and result ordering before and after the change. For an API migration, ask `migrate` which clients need the old contract and how to roll back.
+
 Can an `async def` endpoint still block other requests? Yes. Start with one of the eight FastAPI Quality skills, `$fastapi-quality-review`, to trace the call that does the work.
 
 ## Install the review skill

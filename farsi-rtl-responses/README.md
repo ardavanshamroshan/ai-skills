@@ -1,6 +1,8 @@
 # Farsi RTL Responses
 
-Keep Persian prose right-to-left and commands left-to-right in mixed-language replies.
+I use this skill to keep Persian explanations readable and shell commands easy to copy. It separates right-to-left prose from left-to-right code and paths.
+
+<p dir="rtl" lang="fa">این مهارت را برای پاسخ‌های دوزبانه ساختم تا توضیحات فارسی راست‌به‌چپ باشند و بتوان دستورها و مسیرها را بدون تغییر کپی کرد. <a href="https://ardavanshamroshan.github.io/ai-skills/fa/skills/farsi-rtl-responses">راهنمای فارسی</a></p>
 
 ## Before
 

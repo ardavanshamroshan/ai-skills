@@ -4,9 +4,9 @@
 
 # AI skills and coding workflows
 
-A bilingual handbook for developers using Codex and Cursor. Pick one task, try the prompt and compare the answer with a result you can verify.
+I started this handbook when I kept forgetting which skill to call for a particular task. It now covers the tools I built for Codex and Cursor, the third-party skills I use alongside them and the checks I run before accepting a change. Pick a task, install one skill and try its sample prompt.
 
-[English guide](https://ardavanshamroshan.github.io/ai-skills/) · [راهنمای فارسی](docs/fa/index.md) · [Getting started](docs/getting-started.md)
+[English guide](https://ardavanshamroshan.github.io/ai-skills/) · [راهنمای فارسی](https://ardavanshamroshan.github.io/ai-skills/fa/) · [Getting started](docs/getting-started.md) · [معرفی فارسی](README.fa.md)
 
 ## Try a read-only Laravel review
 
@@ -28,9 +28,9 @@ The [SQLite example](https://github.com/ardavanshamroshan/laravel-quality/tree/m
 
 ## Skills I built
 
-- [Laravel Quality](https://github.com/ardavanshamroshan/laravel-quality) includes ten independent Laravel and PHP skills for Codex and Cursor. [English quickstart](docs/skills/laravel-quality.md) · [راهنمای فارسی](docs/fa/skills/laravel-quality.md) · [Runnable Eloquent example](https://github.com/ardavanshamroshan/laravel-quality/tree/main/examples/orders)
-- [FastAPI Quality](https://github.com/ardavanshamroshan/fastapi-quality) includes eight skills for Python and FastAPI. [English guide](docs/skills/fastapi-quality.md) · [راهنمای فارسی](docs/fa/skills/fastapi-quality.md)
-- [Persian Content & RTL UI](https://github.com/ardavanshamroshan/persian-rtl-ui) covers Persian editing and right-to-left interfaces. [English guide](docs/skills/persian-rtl-ui.md) · [راهنمای فارسی](docs/fa/skills/persian-rtl-ui.md)
+- [Laravel Quality](https://github.com/ardavanshamroshan/laravel-quality) offers ten independent skills for auditing Laravel projects, cleaning up PHP, refactoring and writing tests. [English quickstart](docs/skills/laravel-quality.md) · [راهنمای فارسی](docs/fa/skills/laravel-quality.md) · [Runnable Eloquent example](https://github.com/ardavanshamroshan/laravel-quality/tree/main/examples/orders)
+- [FastAPI Quality](https://github.com/ardavanshamroshan/fastapi-quality) offers eight skills for reviewing async code, improving database calls and planning API migrations. [English guide](docs/skills/fastapi-quality.md) · [راهنمای فارسی](docs/fa/skills/fastapi-quality.md)
+- [Persian Content & RTL UI](https://github.com/ardavanshamroshan/persian-rtl-ui) edits Persian prose, fixes right-to-left interfaces or checks both together. [English guide](docs/skills/persian-rtl-ui.md) · [راهنمای فارسی](docs/fa/skills/persian-rtl-ui.md)
 - [Farsi RTL Responses](farsi-rtl-responses/) separates right-to-left explanations from left-to-right commands and code. See the [formatting example](farsi-rtl-responses/README.md).
 - [Model Routing](https://github.com/ardavanshamroshan/model-routing) recommends a model and reasoning level for a coding task. You control the final selection. [English guide](docs/skills/model-routing.md) · [راهنمای فارسی](docs/fa/skills/model-routing.md)
 

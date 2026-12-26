@@ -1,6 +1,8 @@
 # Getting started
 
-Handbook for **AI agent skills** on this machine — install, when to reach for each one, expected results, and workflows. Skill pages cover what it does, when to reach for it, prerequisites, samples, and “it’s working if”.
+I started this handbook when I could remember what I wanted to do but kept forgetting which skill to call. I now start with a task and decide what evidence would convince me it worked.
+
+For a module with duplicated business rules, start with [Laravel Quality](/skills/laravel-quality). For slow requests, try [FastAPI Quality](/skills/fastapi-quality). For bilingual lessons, choose [Persian Content & RTL UI](/skills/persian-rtl-ui). If the scope is unclear, [Model Routing](/skills/model-routing) can help you choose a reasoning level.
 
 ## Skill vs executable vs rule
 

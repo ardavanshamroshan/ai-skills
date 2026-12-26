@@ -1,5 +1,7 @@
 # Workflow: UI pipeline
 
+I start with one interaction from the reference. On a bilingual page, I open search, enter a Persian phrase and check whether the result still shows the file path in the right order. I repeat the same check at phone width.
+
 End-to-end path from reference UI → implementation polish.
 
 ## Steps

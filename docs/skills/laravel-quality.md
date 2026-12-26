@@ -2,7 +2,9 @@
 
 [GitHub](https://github.com/ardavanshamroshan/laravel-quality) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/laravel-quality) · [MIT license](https://github.com/ardavanshamroshan/laravel-quality/blob/main/LICENSE)
 
-I built ten independent skills for Laravel and PHP. Start with a read-only review to see what your agent can establish from a diff. Use a separate refactoring skill when you want code changes.
+I built ten independent skills for PHP and Laravel so I could ask different questions at each stage of a change. Where is the discount calculated? Can I move that logic without changing an order total? Which test would catch a mistake?
+
+For a single change, start with `review`. For recurring issues across a module, choose `audit`. Both report findings without editing files. I use `cleanup` for local simplifications and `refactor` when logic belongs in a different place. Before moving a calculation, record the totals for valid and expired discounts and check both again afterwards.
 
 ## Install the review skill
 
@@ -43,8 +45,18 @@ Then run the example to check the answer. It uses an in-memory SQLite database a
 
 ## Choose the right skill
 
-Use **review** for a specific diff, **audit** for recurring design issues, **cleanup** for local simplifications and **refactor** for moving logic across boundaries. Use **readable** to improve presentation while preserving behavior and **test** to plan coverage or verify an isolated test run.
+Use **review** for a specific diff, **audit** for recurring design issues, **cleanup** for local simplifications and **refactor** for moving logic across boundaries. Use **readable** to improve presentation while preserving behavior and **test** to plan coverage, write regression tests or verify an isolated run.
 
 Use **modern** to check compatibility, **migrate** to preserve behavior across interfaces, **security** to implement a specified access rule, and **teach** for guided practice.
 
 [Browse the skill files](https://github.com/ardavanshamroshan/laravel-quality#skills) · [More prompts](https://github.com/ardavanshamroshan/laravel-quality/blob/main/docs/guide.md#prompts)
+
+I wrote about this example in [Why one order can hide an Eloquent N+1 problem](https://laravel-news.com/community/why-one-order-can-hide-an-eloquent-n1-problem-20671) for Laravel News Community.
+
+## Audit an orders module
+
+With `laravel-quality-audit` installed, try a wider request.
+
+> `$laravel-quality-audit` Find duplicated discount logic across the orders module. Cite the files, recommend which part to refactor first and explain why. Make no edits.
+
+Check that both paths apply the same business rule before combining them. A discount on the order date may differ from one calculated at payment time.

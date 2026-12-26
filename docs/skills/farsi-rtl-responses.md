@@ -2,7 +2,7 @@
 
 [Skill source](https://github.com/ardavanshamroshan/ai-skills/blob/main/farsi-rtl-responses/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/farsi-rtl-responses)
 
-Keep Persian replies readable by separating right-to-left explanations from left-to-right code, commands and paths.
+I use this skill when I want a Persian explanation that I can follow in a terminal. Ask for the reasoning in Persian and each command on its own line. Copy a path from the reply and compare it character by character with the original. For a website or a document, use the separate layout guide below.
 
 ## Install
 

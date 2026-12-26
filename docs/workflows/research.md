@@ -1,5 +1,7 @@
 # Workflow: research & docs
 
+I start with the version in the project’s lockfile. I ask for the relevant passage in that version’s documentation, then compare it with the call site. If the example uses a newer API, I ask for an example that matches the installed version.
+
 ## Steps
 
 1. **Library / framework facts** — `$find-docs` or “use Context7” (rule auto-nudges).

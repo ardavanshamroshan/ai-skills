@@ -2,9 +2,11 @@
 
 ## Skill guides
 
-- [Laravel Quality](/skills/laravel-quality) — Explore ten Laravel and PHP skills and trace query counts for an order list.
-- [FastAPI Quality](/skills/fastapi-quality) — Explore eight Python and FastAPI skills. Start by checking an async route for blocking calls.
-- [Persian Content & RTL UI](/skills/persian-rtl-ui) — Fix Persian spacing and check that commands and paths stay readable in a right-to-left interface.
+- [Laravel Quality](/skills/laravel-quality) — Audit Laravel modules, clean up PHP, refactor shared logic and write regression tests with ten independent skills.
+- [FastAPI Quality](/skills/fastapi-quality) — Trace blocking calls, refactor repeated queries and plan API migrations with eight Python and FastAPI skills.
+- [Persian Content & RTL UI](/skills/persian-rtl-ui) — Edit Persian prose, fix right-to-left layouts or check both on a bilingual page with code and file paths.
+- [Model Routing](/skills/model-routing) — Get a model and reasoning recommendation based on scope, uncertainty and the cost of a mistake. You choose the settings.
+- [Farsi RTL Responses](/skills/farsi-rtl-responses) — Keep Persian chat replies readable by separating commands and file paths from the explanation.
 
 ## Installed skills
 

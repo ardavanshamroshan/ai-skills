@@ -2,6 +2,10 @@
 
 [GitHub](https://github.com/ardavanshamroshan/persian-rtl-ui) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/persian-rtl-ui)
 
+While writing bilingual lessons, I sometimes needed to revise one sentence and leave the layout alone. Other times the wording was right, but a list number fell outside the page on a phone. I built three modes so I could choose which part to change.
+
+Use `persian content` for wording, spelling and terminology, `persian rtl ui` for typography, navigation and mixed-direction text, or `both` to edit the prose first and check the layout with the final copy.
+
 A Persian sentence can have two independent problems. A word may need a half-space, and the file path beside it may display in the wrong order. The skill `$persian-rtl-ui` lets you fix either problem separately or check both together.
 
 ## Install once

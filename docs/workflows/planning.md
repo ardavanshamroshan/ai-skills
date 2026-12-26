@@ -1,5 +1,7 @@
 # Workflow: planning & grilling
 
+Before I ask for code, I write down what a user should see on a second attempt. If checkout succeeds but the response is lost, should the next request return the original order? Turn the answer into a test before choosing a design.
+
 Use when an idea is fuzzy and you need commitment before coding.
 
 ## Pick a grilling skill

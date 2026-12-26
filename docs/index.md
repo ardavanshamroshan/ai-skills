@@ -3,9 +3,9 @@ layout: home
 markdownStyles: false
 
 intro:
-  name: AI Skills
+  name: AI Skills Handbook
   text: Agent skills handbook
-  tagline: Use Codex and Cursor to review Laravel and FastAPI code, edit Persian text and check right-to-left layouts.
+  tagline: I document the skills I build and use in Codex and Cursor. Choose a task, install a skill and try a prompt with a result you can check.
   actions:
     - theme: brand
       text: Try Laravel Quality
@@ -44,19 +44,19 @@ shortcuts:
 
 lessons:
   - title: Laravel Quality
-    details: Review a Laravel diff and reproduce a 21-to-2 query example with Eloquent and SQLite.
+    details: Audit Laravel modules, clean up PHP, refactor shared logic and write regression tests with ten independent skills.
     link: /skills/laravel-quality
   - title: FastAPI Quality
-    details: Explore eight Python and FastAPI skills. Start by checking an async route for blocking calls.
+    details: Trace blocking calls, refactor repeated queries and plan API migrations with eight Python and FastAPI skills.
     link: /skills/fastapi-quality
   - title: Persian Content & RTL UI
-    details: Fix Persian spacing and check that commands and paths stay readable in a right-to-left interface.
+    details: Edit Persian prose, fix right-to-left layouts or check both on a bilingual page with code and file paths.
     link: /skills/persian-rtl-ui
   - title: Farsi RTL Responses
-    details: Keep Persian explanations readable alongside commands, snippets and paths.
+    details: Keep Persian chat replies readable by separating commands and file paths from the explanation.
     link: /skills/farsi-rtl-responses
   - title: Model Routing
-    details: Compare a model recommendation with your task requirements before choosing a reasoning level.
+    details: Get a model and reasoning recommendation based on scope, uncertainty and the cost of a mistake. You choose the settings.
     link: /skills/model-routing
   - title: Skill vs rule vs CLI
     details: Know what installs instructions, what installs executables, and what always-on rules change agent behavior.

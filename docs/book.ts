@@ -168,7 +168,7 @@ const faNav: DefaultTheme.NavItem[] = [
 ]
 
 export default {
-  title: 'AI Skills', description: 'Installed AI agent skills, rules, workflows, and install guides',
+  title: 'AI Skills', description: 'AI Skills Handbook by Ardavan Shamroshan. Choose a skill, install it in Codex or Cursor and check its results.',
   sidebar: enSidebar, nav: enNav,
-  fa: { title: 'مهارت‌های AI', description: 'مستندات مهارت‌ها، قوانین و گردش‌کارهای ایجنت', sidebar: faSidebar, nav: faNav }
+  fa: { title: 'مهارت‌های AI', description: 'راهنمای انتخاب و نصب مهارت‌های کدکس و کرسر، همراه با نمونه‌درخواست و روش بررسی نتیجه', sidebar: faSidebar, nav: faNav }
 }

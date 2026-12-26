@@ -1,5 +1,7 @@
 # Workflow: review & cleanup
 
+I separate a review from an edit. For a checkout change, I first ask which lines decide whether to reuse an order. After the edit, I retry the request and compare the order ID and stock count. A clean diff alone cannot tell me whether stock fell twice.
+
 ## Steps
 
 1. **Diff review** — `/code-review against main` (or another fixed point).
