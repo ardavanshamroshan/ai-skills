@@ -1,5 +1,7 @@
 # `/handoff`
 
+[Skill source](https://github.com/mattpocock/skills/blob/main/skills/productivity/handoff/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/handoff)
+
 Compact the current conversation into a handoff document for another agent to pick up.
 
 **Type:** prompt-driven · writes to OS temp
@@ -11,6 +13,31 @@ npx skills@latest add mattpocock/skills --skill=handoff
 ```
 
 Then type `/handoff` (optionally with what the next session should focus on).
+
+## Try it step by step {#practice}
+
+### Prepare the input
+
+Use a conversation containing one completed task, one unresolved decision and one test result. Remove sensitive details first.
+
+### Send this in chat
+
+Open a new chat in the project. Select the skill by name and send the request below. The first line is the selector. If your editor has already selected it, omit that line.
+
+```text
+/handoff
+Write a handoff for the next session to check retry behavior.
+Include changed paths, the last verified result, open decisions and
+the next check. Link existing notes. Return the temporary file path.
+```
+
+### Check the result
+
+Read the file before sharing it. A new reader should know what was tested, what remains an assumption and which files to open first.
+
+**Next check.** Temporary paths may disappear or be inaccessible on another machine. Transfer the reviewed note explicitly and recheck branch state in the next session.
+
+[Installation and troubleshooting](/getting-started#first-skill)
 
 ## What it does
 

@@ -1,5 +1,7 @@
 # `/grill-me`
 
+[Skill source](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/grill-me)
+
 A relentless interview to sharpen a plan or design.
 
 **Type:** prompt-driven · writes nothing
@@ -11,6 +13,31 @@ npx skills@latest add mattpocock/skills --skill=grill-me --skill=grilling
 ```
 
 Then type `/grill-me` in your coding agent. Depends on [grilling](/skills/grilling).
+
+## Try it step by step {#practice}
+
+### Prepare the input
+
+Start a fresh conversation with a feature idea and no code. Decide who can cancel an order before discussing implementation.
+
+### Send this in chat
+
+Open a new chat in the project. Select the skill by name and send the request below. The first line is the selector. If your editor has already selected it, omit that line.
+
+```text
+/grill-me
+I want customers to cancel orders. Ask the questions we can answer
+now. Recommend an answer for each and wait for me. Do not write
+files.
+```
+
+### Check the result
+
+You should be asked which states allow cancellation and what happens after payment. Answer that only unpaid orders may be cancelled. The next round should reflect that decision.
+
+**Next check.** Ask for an example of a rejected cancellation. If implementation starts early, return to open decisions and confirm the agreed rule first.
+
+[Installation and troubleshooting](/getting-started#first-skill)
 
 ## What it does
 

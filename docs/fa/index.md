@@ -26,16 +26,16 @@ groups:
   count: 1
 shortcuts:
 - - کیفیت لاراول
-  - بازبینی تغییرات
-  - /fa/skills/laravel-quality
+  - تمرین ۱۰ مهارت
+  - /fa/skills/laravel-quality#skills
   - 6
 - - راه‌اندازی
   - شروع کار
   - /fa/getting-started
   - 4
 - - فهرست ابزارها
-  - مشاهدهٔ ابزارها
-  - /fa/catalog
+  - آموزش استفاده
+  - /fa/catalog#tutorials
   - 2
 - - طراحی رابط
   - ساخت رابط

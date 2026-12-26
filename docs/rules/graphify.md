@@ -23,3 +23,16 @@ Skip when `graphify-out/graph.json` does not exist.
 ## On this machine
 
 CLI: `graphify` (available). Rule: `~/.cursor/rules/graphify.mdc`.
+
+## Try it step by step {#practice}
+
+Open a new conversation with the rule enabled. Omit the skill name to check whether the rule takes effect on its own.
+
+Use an existing graph of a practice repository.
+
+```text
+Using the existing graph, trace OrderController to InvoiceService.
+Confirm each edge against source. Do not update the graph.
+```
+
+**Check the result.** Check one call in the source. When the graph is missing or stale, report that gap and avoid inferring that a call cannot exist.

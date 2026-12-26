@@ -18,6 +18,45 @@ npx skills add ardavanshamroshan/persian-rtl-ui --skill persian-rtl-ui --agent c
 
 If you installed it manually, update that copy. For Cursor, copy the [project rule](https://github.com/ardavanshamroshan/persian-rtl-ui/blob/main/rules/persian-rtl-ui.mdc) into `.cursor/rules/` and use `@persian-rtl-ui` with the same mode names.
 
+## Try it step by step {#practice}
+
+### Prepare the input
+
+Make a practice copy of a paragraph containing a path. Run each mode separately on the same initial input. In Cursor use `@persian-rtl-ui` in place of the dollar-prefixed selector.
+
+### Send this in chat
+
+Open a new chat in the project. Select the skill by name and send the request below. The first line is the selector. If your editor has already selected it, omit that line.
+
+```text
+$persian-rtl-ui both
+Review this sample in chat only. Show the corrected sentence and
+HTML that isolates the path. Keep the path unchanged.
+می توانید فایل docs/fa/index.md را باز کنید.
+```
+
+### Check the result
+
+In writing mode expect می‌توانید with a half-space. In layout mode expect a left-to-right path with the original wording intact. In both mode check the corrected spelling and markup together.
+
+**Next check.** Paste the path into a text editor. If a slash or period moved, check the text and the direction boundary separately. Keep the sentence’s period outside the path.
+
+### Repeat with just one mode
+
+```text
+$persian-rtl-ui persian content
+Review spelling only. Keep the markup unchanged.
+می توانید فایل docs/fa/index.md را باز کنید.
+```
+
+```text
+$persian-rtl-ui persian rtl ui
+Show HTML for this sentence. Keep the wording unchanged.
+می توانید فایل docs/fa/index.md را باز کنید.
+```
+
+[Installation and troubleshooting](/getting-started#first-skill)
+
 ## Edit the sentence
 
 Use `$persian-rtl-ui persian content` to proofread the text while keeping the layout unchanged.

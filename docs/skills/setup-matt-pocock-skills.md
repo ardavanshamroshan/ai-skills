@@ -1,5 +1,7 @@
 # `/setup-matt-pocock-skills`
 
+[Skill source](https://github.com/mattpocock/skills/blob/main/skills/engineering/setup-matt-pocock-skills/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/setup-matt-pocock-skills)
+
 Set up one repo so the other skills know how it works.
 
 **Type:** prompt-driven · run once per repo
@@ -11,6 +13,31 @@ npx skills@latest add mattpocock/skills --skill=setup-matt-pocock-skills
 ```
 
 Then type `/setup-matt-pocock-skills` in your coding agent.
+
+## Try it step by step {#practice}
+
+### Prepare the input
+
+Open one repository on a working branch. Locate its issue tracker and existing contributor docs. This setup can write repository files.
+
+### Send this in chat
+
+Open a new chat in the project. Select the skill by name and send the request below. The first line is the selector. If your editor has already selected it, omit that line.
+
+```text
+/setup-matt-pocock-skills
+Inspect this repo and propose the issue tracker, domain docs and any
+triage labels. Show what you inferred and ask me before writing the
+configuration.
+```
+
+### Check the result
+
+Confirm the actual tracker and glossary paths. Review the proposed files under docs/agents/ and the reference in the existing agent instructions.
+
+**Next check.** After approving the writes, inspect the diff. Preserve existing instructions and remove guessed labels from the proposal before committing.
+
+[Installation and troubleshooting](/getting-started#first-skill)
 
 ## What it does
 

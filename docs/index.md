@@ -26,16 +26,16 @@ groups:
   count: 1
 shortcuts:
 - - Laravel Quality
-  - Review a change
-  - /skills/laravel-quality
+  - Try 10 skills
+  - /skills/laravel-quality#skills
   - 6
 - - Setup
   - Get started
   - /getting-started
   - 4
 - - Tool catalog
-  - Browse tools
-  - /catalog
+  - Usage tutorials
+  - /catalog#tutorials
   - 2
 - - UI workflow
   - Build an interface

@@ -1,5 +1,7 @@
 # `/code-review`
 
+[Skill source](https://github.com/mattpocock/skills/blob/main/skills/engineering/code-review/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/code-review)
+
 Review the changes since a fixed point along two axes: **Standards** and **Spec**.
 
 **Type:** parallel sub-agents · does not merge the two verdicts
@@ -11,6 +13,31 @@ npx skills@latest add mattpocock/skills --skill=code-review
 ```
 
 Then type `/code-review against main` (or another fixed point).
+
+## Try it step by step {#practice}
+
+### Prepare the input
+
+Choose a base commit and a short requirement. Here the feature must reject a negative quantity. Attach the requirement and the changed files.
+
+### Send this in chat
+
+Open a new chat in the project. Select the skill by name and send the request below. The first line is the selector. If your editor has already selected it, omit that line.
+
+```text
+/code-review
+Review this branch against main. The requirement is to reject
+negative quantities. Separate project standards from requirement
+coverage. Cite lines and identify missing tests. No edits.
+```
+
+### Check the result
+
+The report should evaluate conventions and behavior separately. A well-formatted change can still accept minus one. Ask for evidence at the validation boundary.
+
+**Next check.** Compare the reported files with git diff --name-only main...HEAD. If the branch is different or uncommitted changes matter, state the exact range and scope.
+
+[Installation and troubleshooting](/getting-started#first-skill)
 
 ## What it does
 

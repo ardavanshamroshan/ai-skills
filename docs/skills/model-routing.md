@@ -14,6 +14,34 @@ npx skills add ardavanshamroshan/model-routing --skill model-routing --agent cod
 
 In Cursor, you can also enable the [project rule](https://github.com/ardavanshamroshan/model-routing/blob/main/rules/model-routing.mdc) for automatic recommendations. The [installation guide](https://github.com/ardavanshamroshan/model-routing#installation) covers both options.
 
+## Try it step by step {#practice}
+
+### Prepare the input
+
+Use the same checkout screen for all three tasks. List the models available in your editor so the suggestion is usable.
+
+### Send this in chat
+
+Open a new chat in the project. Select the skill by name and send the request below. The first line is the selector. If your editor has already selected it, omit that line.
+
+```text
+$model-routing
+Recommend a model and effort for each task. Fix the label Buyy. Add
+a required postal code with validation and tests. Investigate
+duplicate orders after simultaneous retries. Explain each choice. Do
+not edit files.
+```
+
+### Check the result
+
+The current example policy assigns low, medium and high effort respectively. The third answer should mention write ordering or transactions. You still have to select the model yourself.
+
+**Next check.** Change one fact. Tell the agent the postal code affects three billing providers. Ask which new dependency changed the recommendation.
+
+For explicit selection keep the skill installed. For automatic suggestions in Cursor, place the [rule file](https://github.com/ardavanshamroshan/model-routing/blob/main/rules/model-routing.mdc) under `.cursor/rules/` in the project. It uses `alwaysApply: true`. Check its first suggestion in a new chat before relying on it.
+
+[Installation and troubleshooting](/getting-started#first-skill)
+
 ## Example request
 
 > `model-routing` Compare the effort needed to correct a typo with the effort needed to diagnose duplicate orders after concurrent retries. Recommend a setting for each and explain why.

@@ -1,5 +1,7 @@
 # `grilling`
 
+[Skill source](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/grilling)
+
 Shared interview engine behind `/grill-me` and `/grill-with-docs`.
 
 **Type:** dependency skill
@@ -10,7 +12,32 @@ Shared interview engine behind `/grill-me` and `/grill-with-docs`.
 npx skills@latest add mattpocock/skills --skill=grilling
 ```
 
-Usually installed automatically with grill-me / grill-with-docs. Prefer invoking those wrappers unless you want the raw engine.
+Include the dependency explicitly when installing either wrapper. Prefer invoking those wrappers unless you want the raw engine.
+
+## Try it step by step {#practice}
+
+### Prepare the input
+
+Use this interview method when the answer to one question determines which question to ask next. The grill-me wrapper is the easiest entry point.
+
+### Send this in chat
+
+Send the following in chat.
+
+```text
+Use the grilling interview method.
+Plan a daily report. We have not chosen the audience or delivery
+channel. Ask only independent questions first. Wait for my answers
+before asking channel-specific questions.
+```
+
+### Check the result
+
+Choose an internal dashboard. The next round can cover refresh timing and access. Questions about email subject lines should drop out.
+
+**Next check.** If a question assumes an unanswered choice, ask which prerequisite it needs. Finish by confirming the decisions and unresolved assumptions.
+
+[Installation and troubleshooting](/getting-started#first-skill)
 
 ## What it does
 

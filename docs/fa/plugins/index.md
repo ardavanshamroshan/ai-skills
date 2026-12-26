@@ -7,3 +7,9 @@
 - [Supabase](/fa/plugins/supabase)
 
 [English](/plugins/)
+
+## انتخاب تمرین اول
+
+- [ساخت دو پاسخ نمونه برای سفارش](/fa/plugins/postman#practice)
+- [بررسی ایندکس سفارش‌های تازه](/fa/plugins/mongodb#practice)
+- [مقایسهٔ فراخوانی کلاینت با SQL](/fa/plugins/supabase#practice)

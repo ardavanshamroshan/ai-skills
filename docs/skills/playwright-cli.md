@@ -1,5 +1,7 @@
 # `playwright-cli`
 
+[Skill source](https://github.com/microsoft/playwright-cli) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/playwright-cli)
+
 Automate browser interactions and UI checks from the agent or a terminal.
 
 **Source:** [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) · skill + CLI
@@ -13,6 +15,32 @@ playwright-cli --version
 ```
 
 The second command installs the agent skill. The CLI works without the skill; the skill teaches the agent the command surface.
+
+## Try it step by step {#practice}
+
+### Prepare the input
+
+Practice with a saved accessibility snapshot from a test project. For this exercise the snapshot has a Search field and a Go button but no result list. No browser is needed.
+
+### Send this in chat
+
+Send the following in chat.
+
+```text
+Use playwright-cli as a reference only.
+Read this saved snapshot only. It contains textbox Search [ref=e2]
+and button Go [ref=e5]. Describe the steps for searching for
+“orders” and the evidence needed to confirm success. Do not launch
+anything.
+```
+
+### Check the result
+
+The proposed sequence targets the Search field and Go button. The initial snapshot provides no evidence that results appeared. A later snapshot needs an expected result or an explicit empty state.
+
+**Next check.** References belong to one snapshot. If the saved page changes, identify the elements again by their role and name. Never treat a planned interaction as a passed check.
+
+[Installation and troubleshooting](/getting-started#first-skill)
 
 ## What it does
 

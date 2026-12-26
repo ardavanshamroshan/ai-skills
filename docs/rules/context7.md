@@ -34,3 +34,16 @@ Rule file lives under `~/.cursor/rules/context7.mdc` on this machine.
 
 - [Context7 CLI](https://context7.com/docs/clients/cli)
 - [upstash/context7](https://github.com/upstash/context7)
+
+## Try it step by step {#practice}
+
+Open a new conversation with the rule enabled. Omit the skill name to check whether the rule takes effect on its own.
+
+Open a project with an identified library version.
+
+```text
+Which routing convention applies to our installed Next.js version?
+Show the supporting documentation.
+```
+
+**Check the result.** Check whether the agent looked up the correct library and version. If the lookup failed, try the [manual workflow](/skills/find-docs#practice).

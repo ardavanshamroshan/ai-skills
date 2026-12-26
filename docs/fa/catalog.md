@@ -1,5 +1,7 @@
 # کاتالوگ
 
+از [اولین تمرین](/fa/getting-started#first-skill) شروع کنید. برای دیدن درخواست آماده و نتیجهٔ مورد انتظار، مهارت مورد نظر را از هر مجموعه انتخاب کنید.
+
 ## راهنماهای مهارت‌ها
 
 - [Laravel Quality](/fa/skills/laravel-quality) — با ده مهارت مستقل، ساختار ماژول‌های لاراول را بررسی کنید، کد PHP را پاک‌سازی و بازآرایی کنید و آزمون بازگشت بنویسید.
@@ -7,6 +9,14 @@
 - [Persian Content & RTL UI](/fa/skills/persian-rtl-ui) — متن فارسی را ویرایش کنید، چیدمان راست‌به‌چپ را اصلاح کنید یا هر دو را در صفحه‌ای دوزبانه با کد و مسیر فایل بررسی کنید.
 - [Model Routing](/fa/skills/model-routing) — با توجه به دامنهٔ کار، ابهام و پیامد اشتباه، پیشنهاد مدل و سطح استدلال بگیرید. انتخاب نهایی با شماست.
 - [Farsi RTL Responses](/fa/skills/farsi-rtl-responses) — در پاسخ‌های فارسی، دستورها و مسیر فایل‌ها را جدا از توضیحات بنویسید تا بتوان آن‌ها را درست خواند و کپی کرد.
+
+## آموزش استفاده از مهارت‌ها {#tutorials}
+
+**[Laravel Quality](/fa/skills/laravel-quality#skills)** · [review](/fa/skills/laravel-quality#use-review) · [audit](/fa/skills/laravel-quality#use-audit) · [cleanup](/fa/skills/laravel-quality#use-cleanup) · [readable](/fa/skills/laravel-quality#use-readable) · [test](/fa/skills/laravel-quality#use-test) · [refactor](/fa/skills/laravel-quality#use-refactor) · [modern](/fa/skills/laravel-quality#use-modern) · [security](/fa/skills/laravel-quality#use-security) · [migrate](/fa/skills/laravel-quality#use-migrate) · [teach](/fa/skills/laravel-quality#use-teach)
+
+**[FastAPI Quality](/fa/skills/fastapi-quality#skills)** · [review](/fa/skills/fastapi-quality#use-review) · [audit](/fa/skills/fastapi-quality#use-audit) · [cleanup](/fa/skills/fastapi-quality#use-cleanup) · [refactor](/fa/skills/fastapi-quality#use-refactor) · [modern](/fa/skills/fastapi-quality#use-modern) · [security](/fa/skills/fastapi-quality#use-security) · [migrate](/fa/skills/fastapi-quality#use-migrate) · [teach](/fa/skills/fastapi-quality#use-teach)
+
+[Model Routing](/fa/skills/model-routing#practice) · [Persian Content & RTL UI](/fa/skills/persian-rtl-ui#practice) · [Farsi RTL Responses](/fa/skills/farsi-rtl-responses#practice)
 
 ## مهارت‌های نصب‌شده
 

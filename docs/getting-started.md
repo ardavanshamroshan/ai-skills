@@ -13,7 +13,7 @@ For a module with duplicated business rules, start with [Laravel Quality](/skill
 | **Rule** | Always-on guidance (Cursor rules / AGENTS hooks) | `context7.mdc`, `graphify.mdc` |
 | **Plugin skill** | Shipped inside a Cursor plugin cache | Postman `api-engineer` |
 
-Installing a skill does **not** always install its CLI. Check each page’s “Separate CLI?” section.
+Installing a skill does **not** always install its CLI. Check the prerequisites in the guide before running a separate tool.
 
 ## Install a skill
 
@@ -32,6 +32,24 @@ Useful flags:
 - `-l` — list skills in a repo without installing
 
 Discover skills: [skills.sh](https://skills.sh/) or `npx skills find design`.
+
+## Your first skill from start to finish {#first-skill}
+
+1. Pick a small task. Start by finding a GSAP skill without adding it to your project. The installation example above sets up `find-skills` itself.
+2. Run the installation command in a **terminal** in the project folder. Use the agent you intend to open. Review the selected files and confirm the destination.
+3. Start a fresh **chat** in that project. In Codex type `$` and select the installed name. In Cursor use the skill picker or request the skill by name. Slash commands depend on the host. A selector belongs in chat, never in the shell.
+4. Send this request with `find-skills` selected.
+
+```text
+Find the skill for overlapping GSAP tweens.
+Return the repository and the exact skill name. Do not install it.
+```
+
+Look for `greensock/gsap-skills` and `gsap-timeline`. Compare the response with the [timeline exercise](/skills/gsap-timeline#practice). For a real project, review the proposed diff and repeat one boundary case before accepting changes.
+
+### If the skill is missing
+
+Check the target agent, project root and the folder containing `SKILL.md`. Reopen the project after installation. Keep one current copy with its references. If the instructions load but a command is missing, check the separate executable or plugin first. If an answer claims to have run a test, ask for the command, output and skipped cases.
 
 ## After install
 

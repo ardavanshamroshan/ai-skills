@@ -24,3 +24,9 @@ Path pattern:
 - [Postman](/plugins/postman)
 - [MongoDB](/plugins/mongodb)
 - [Supabase](/plugins/supabase)
+
+## Choose a first exercise
+
+- [Mock two order responses](/plugins/postman#practice)
+- [Evaluate an index for recent orders](/plugins/mongodb#practice)
+- [Compare a client call with SQL](/plugins/supabase#practice)

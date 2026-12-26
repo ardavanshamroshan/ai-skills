@@ -1,5 +1,7 @@
 # Catalog
 
+Start with [your first skill](/getting-started#first-skill). For each collection, choose a task below to open its prompt and expected result.
+
 ## Skill guides
 
 - [Laravel Quality](/skills/laravel-quality) — Audit Laravel modules, clean up PHP, refactor shared logic and write regression tests with ten independent skills.
@@ -7,6 +9,14 @@
 - [Persian Content & RTL UI](/skills/persian-rtl-ui) — Edit Persian prose, fix right-to-left layouts or check both on a bilingual page with code and file paths.
 - [Model Routing](/skills/model-routing) — Get a model and reasoning recommendation based on scope, uncertainty and the cost of a mistake. You choose the settings.
 - [Farsi RTL Responses](/skills/farsi-rtl-responses) — Keep Persian chat replies readable by separating commands and file paths from the explanation.
+
+## Usage tutorials {#tutorials}
+
+**[Laravel Quality](/skills/laravel-quality#skills)** · [review](/skills/laravel-quality#use-review) · [audit](/skills/laravel-quality#use-audit) · [cleanup](/skills/laravel-quality#use-cleanup) · [readable](/skills/laravel-quality#use-readable) · [test](/skills/laravel-quality#use-test) · [refactor](/skills/laravel-quality#use-refactor) · [modern](/skills/laravel-quality#use-modern) · [security](/skills/laravel-quality#use-security) · [migrate](/skills/laravel-quality#use-migrate) · [teach](/skills/laravel-quality#use-teach)
+
+**[FastAPI Quality](/skills/fastapi-quality#skills)** · [review](/skills/fastapi-quality#use-review) · [audit](/skills/fastapi-quality#use-audit) · [cleanup](/skills/fastapi-quality#use-cleanup) · [refactor](/skills/fastapi-quality#use-refactor) · [modern](/skills/fastapi-quality#use-modern) · [security](/skills/fastapi-quality#use-security) · [migrate](/skills/fastapi-quality#use-migrate) · [teach](/skills/fastapi-quality#use-teach)
+
+[Model Routing](/skills/model-routing#practice) · [Persian Content & RTL UI](/skills/persian-rtl-ui#practice) · [Farsi RTL Responses](/skills/farsi-rtl-responses#practice)
 
 ## Installed skills
 

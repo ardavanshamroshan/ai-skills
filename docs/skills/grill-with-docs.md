@@ -1,5 +1,7 @@
 # `/grill-with-docs`
 
+[Skill source](https://github.com/mattpocock/skills/blob/main/skills/engineering/grill-with-docs/SKILL.md) · [<bdi lang="fa" dir="rtl">فارسی</bdi>](/fa/skills/grill-with-docs)
+
 Same relentless interview as `/grill-me`, but it also builds your project's domain model as you go.
 
 **Type:** prompt-driven · writes glossary/ADRs
@@ -12,6 +14,32 @@ npx skills@latest add mattpocock/skills \
 ```
 
 Then type `/grill-with-docs`. Depends on [grilling](/skills/grilling) and [domain-modeling](/skills/domain-modeling).
+
+## Try it step by step {#practice}
+
+### Prepare the input
+
+Open a practice branch with an order model and a glossary. Make the current meaning of order visible before the interview.
+
+### Send this in chat
+
+Open a new chat in the project. Select the skill by name and send the request below. The first line is the selector. If your editor has already selected it, omit that line.
+
+```text
+/grill-with-docs
+We call both a payment reversal and an order cancellation a
+reversal. Interview me about the distinction. Show the proposed
+glossary diff before writing. Ask before recording an architecture
+decision.
+```
+
+### Check the result
+
+A useful question is whether an unpaid order can be cancelled. Answer yes. The glossary should then distinguish changing an order state from returning money.
+
+**Next check.** Check GLOSSARY.md against the actual code. Record a separate decision only if there is a lasting trade-off, such as keeping an old public term for clients.
+
+[Installation and troubleshooting](/getting-started#first-skill)
 
 ## What it does
 
